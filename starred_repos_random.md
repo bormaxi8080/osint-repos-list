@@ -8,622 +8,716 @@ This document generated automatically, see [https://github.com/bormaxi8080/osint
 
 **Legal and ethical note.** All tools, programs and techniques published in this repository are used for informational, educational purposes or for information security purposes. The authors are not responsible for the activities that users of these tools and techniques may carry out, and urge them not to use them to carry out harmful or destructive activities directed against other users or groups on the Internet.
 
-Generated at: 2026-11-20
+Generated at: 2026-11-28
 
 **Starred repositories count:** 100
 
 ## Starred Repositories
 
 
-### [BigSearch](https://github.com/garywill/BigSearch)
+### [Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter)
 
-Repository Url: https://github.com/garywill/BigSearch
+Repository Url: https://github.com/awarexone/Agentic-Bug-Hunter
 
-Repository Owner: [garywill](https://github.com/garywill)
+Repository Owner: [awarexone](https://github.com/awarexone)
 
-Description: Browser extension. Definitly more than a GET/POST sender. Handily use search engines via a Flexible Tool! UI has Vimium-like feature 🌐🔍 (Pure-client. No 3rd-party server needed) 大术专搜 既专又广 手敲几下 纵横去往
+Description: AI-powered bug bounty hunting toolkit that works with or without subscription.
 
-**Stars:** 271 / **Created at:** 2020-05-06 / **Last commit:** 2026-11-15
+**Stars:** 6099 / **Created at:** 2026-03-08 / **Last commit:** 2026-11-28
 
-**Topics:** #browser #browser-extension #chrome-addon #chrome-extension #cross-browser #firefox #firefox-addon #firefox-extension #firefox-webextension #librewolf #metasearch #metasearch-engine #multi-search #multiple-searching #search-engine #search-history #search-tool #vimium #web-search #webextension
-
-----
-
-### [BotCommander](https://github.com/Sergei768/BotCommander)
-
-Repository Url: https://github.com/Sergei768/BotCommander
-
-Repository Owner: [Sergei768](https://github.com/Sergei768)
-
-Description: ⌘ BotCommander - A lightweight web interface for managing multiple Python bots
-
-**Stars:** 42 / **Created at:** 2025-06-08 / **Last commit:** 2026-10-13
-
-**Topics:** #admin-panel #bot-manager #bots-framework #scripts-server #self-hosted #telegrambot
+**Topics:** #agentic-ai #ai-security #appsec #bug-bounty #bugcrowd #claude-ai #claude-code #ethical-hacking #graphql-security #hackerone #hacking-tool #llm-security #mcp #osint #penetration-testing #python #recon #red-team #security-tools #vulnerability-scanner
 
 ----
 
-### [Checkmate](https://github.com/bluewave-labs/Checkmate)
+### [CellGuard](https://github.com/seemoo-lab/CellGuard)
 
-Repository Url: https://github.com/bluewave-labs/Checkmate
+Repository Url: https://github.com/seemoo-lab/CellGuard
 
-Repository Owner: [bluewave-labs](https://github.com/bluewave-labs)
+Repository Owner: [seemoo-lab](https://github.com/seemoo-lab)
 
-Description: Checkmate is an open-source, self-hosted tool designed to track and monitor server hardware, uptime, response times, and incidents in real-time with beautiful visualizations. Don't be shy, join here: https://discord.com/invite/NAb6H3UTjK :)
+Description: CellGuard is a research project that analyzes how cellular networks are operated and possibly surveilled
 
-**Stars:** 11076 / **Created at:** 2024-04-30 / **Last commit:** 2026-11-19
+**Stars:** 447 / **Created at:** 2024-06-14 / **Last commit:** 2026-11-25
 
-**Topics:** #good-first-contribution #good-first-issue #good-first-project #hacktoberfest #help-wanted #incident #infrastructure #infrastructure-monitoring #mui #mui-material #server-monitor #server-monitoring #server-monitoring-tools #statuspage #uptime #uptime-checker #uptime-monitor #uptime-monitoring #uptime-status #uptimerobot
-
-----
-
-### [DaProfiler](https://github.com/daprofiler/DaProfiler)
-
-Repository Url: https://github.com/daprofiler/DaProfiler
-
-Repository Owner: [daprofiler](https://github.com/daprofiler)
-
-Description: DaProfiler is an OSINT tool allowing you to collect certain information about yourself in order to rectify by rgpd requests the traces you may have left on the net. DaProfiler is indeed able to recover: Addresses, Social media accounts, e-mail addresses, mobile / landline number, jobs.
-
-**Stars:** 1061 / **Created at:** 2021-06-26 / **Last commit:** 2026-11-19
-
-**Topics:** #email #emails #facebook #france #information-gathering #instagram #intelligence #osint #osint-python #osint-tools #person-search #python #skype #social-media #social-network #threat-intelligence #tracelabs
+**Topics:** #baseband #ios
 
 ----
 
-### [Decepticon](https://github.com/BitterSecurity/Decepticon)
+### [ChatGPT_Telegram_Commentator](https://github.com/DARKM00N1337/ChatGPT_Telegram_Commentator)
 
-Repository Url: https://github.com/BitterSecurity/Decepticon
+Repository Url: https://github.com/DARKM00N1337/ChatGPT_Telegram_Commentator
 
-Repository Owner: [BitterSecurity](https://github.com/BitterSecurity)
+Repository Owner: [DARKM00N1337](https://github.com/DARKM00N1337)
 
-Description: Autonomous Hacking Agent for Red Team
+Description: ChatGPT will write comments on your behalf in telegram and do it the fastest.
 
-**Stars:** 6649 / **Created at:** 2025-06-06 / **Last commit:** 2026-11-19
-
-**Topics:** #agent #ai #ai-penetration-testing #autonomous-exploit-testing #cybersecurity #generative-ai #hacking #langchain #langgraph #llm #pentest #pentesting
+**Stars:** 80 / **Created at:** 2023-06-27 / **Last commit:** 2026-09-03
 
 ----
 
-### [Discord-OSINT](https://github.com/wddadk/Discord-OSINT)
+### [CloudBrute](https://github.com/0xsha/CloudBrute)
 
-Repository Url: https://github.com/wddadk/Discord-OSINT
+Repository Url: https://github.com/0xsha/CloudBrute
 
-Repository Owner: [wddadk](https://github.com/wddadk)
+Repository Owner: [0xsha](https://github.com/0xsha)
 
-Description: No project description
+Description: Awesome cloud enumerator 
 
-**Stars:** 29 / **Created at:** 2023-08-08 / **Last commit:** 2026-11-02
+**Stars:** 1154 / **Created at:** 2020-09-09 / **Last commit:** 2026-11-24
 
-----
-
-### [Erosion](https://github.com/jailbreakdotparty/Erosion)
-
-Repository Url: https://github.com/jailbreakdotparty/Erosion
-
-Repository Owner: [jailbreakdotparty](https://github.com/jailbreakdotparty)
-
-Description: iOS customization toolbox using the worse_query sandbox escape. Supports iOS 26.0 - 26.7.2, iOS 27.0 - 27.2.1, & 27.3b1.
-
-**Stars:** 909 / **Created at:** 2026-08-23 / **Last commit:** 2026-11-19
-
-**Topics:** #customization #ios #tweaking
+**Topics:** #amazon #bugbounty #cloud #cloud-security #cloud-storage #digitalocean #google #hacking #infosec #linode #pentest-tool #pentesting #redteam #s3-bucket #vultr
 
 ----
 
-### [Gotanda](https://github.com/HASH1da1/Gotanda)
+### [CredSniper](https://github.com/ustayready/CredSniper)
 
-Repository Url: https://github.com/HASH1da1/Gotanda
+Repository Url: https://github.com/ustayready/CredSniper
 
-Repository Owner: [HASH1da1](https://github.com/HASH1da1)
+Repository Owner: [ustayready](https://github.com/ustayready)
 
-Description: Gotanda is browser Web Extension for OSINT.
+Description: CredSniper is a phishing framework written with the Python micro-framework Flask and Jinja2 templating which supports capturing 2FA tokens.
 
-**Stars:** 193 / **Created at:** 2019-04-18 / **Last commit:** 2026-10-08
-
-**Topics:** #firefox-addon #information-gathering #javascript-applications #osint #security #security-tools
+**Stars:** 1395 / **Created at:** 2017-10-27 / **Last commit:** 2026-11-26
 
 ----
 
-### [HyperTAG](https://github.com/Mostafa-Abbasi/HyperTAG)
+### [Dark-Light-Viewer](https://github.com/bendobrown/Dark-Light-Viewer)
 
-Repository Url: https://github.com/Mostafa-Abbasi/HyperTAG
+Repository Url: https://github.com/bendobrown/Dark-Light-Viewer
 
-Repository Owner: [Mostafa-Abbasi](https://github.com/Mostafa-Abbasi)
+Repository Owner: [bendobrown](https://github.com/bendobrown)
 
-Description: HyperTAG Bot - AI-Generated Tags and Summaries for Telegram Messages
+Description: Dark Light Viewer - a tool to conduct change detection over time using VIIRS night lights data. 
 
-**Stars:** 54 / **Created at:** 2024-10-20 / **Last commit:** 2026-10-30
-
-**Topics:** #artificial-intelligence #gemini-api #llm #ollama-api #openai-api #openrouter #summary-generator #tag-generator #telegram-bot #textrazor #youtube-captions-scraper
+**Stars:** 60 / **Created at:** 2026-03-03 / **Last commit:** 2026-10-28
 
 ----
 
-### [IOPaint](https://github.com/Sanster/IOPaint)
+### [DeblurGAN](https://github.com/KupynOrest/DeblurGAN)
 
-Repository Url: https://github.com/Sanster/IOPaint
+Repository Url: https://github.com/KupynOrest/DeblurGAN
 
-Repository Owner: [Sanster](https://github.com/Sanster)
+Repository Owner: [KupynOrest](https://github.com/KupynOrest)
 
-Description: Image inpainting tool powered by SOTA AI Model. Remove any unwanted object, defect, people from your pictures or erase and replace(powered by stable diffusion) any thing on your pictures.
+Description: Image Deblurring using Generative Adversarial Networks
 
-**Stars:** 23287 / **Created at:** 2021-11-15 / **Last commit:** 2026-11-19
+**Stars:** 2640 / **Created at:** 2017-04-26 / **Last commit:** 2026-11-26
 
-**Topics:** #inpainting #lama #latent-diffusion #mat #pytorch #stable-diffusion #zits
-
-----
-
-### [KeyPass](https://github.com/yogeshpaliyal/KeyPass)
-
-Repository Url: https://github.com/yogeshpaliyal/KeyPass
-
-Repository Owner: [yogeshpaliyal](https://github.com/yogeshpaliyal)
-
-Description: KeyPass: Open Source Project & An Offline Password Manager. Store, manage, and take control securely.
-
-**Stars:** 788 / **Created at:** 2021-01-31 / **Last commit:** 2026-11-19
-
-**Topics:** #andorid #android #android-app #android-application #android-development #hacktoberfest #kotlin #kotlin-redux #material-design #material3 #mvi #password-generator #password-manager
+**Topics:** #blurry-images #computer-vision #convolutional-networks #convolutional-neural-networks #deblurring #deep-learning #gan #image-manipulation #image-processing #image-to-image-translation #neural-network #paper #pix2pix #pytorch
 
 ----
 
-### [LaZagne](https://github.com/AlessandroZ/LaZagne)
+### [DeepSeek-LLM](https://github.com/deepseek-ai/DeepSeek-LLM)
 
-Repository Url: https://github.com/AlessandroZ/LaZagne
+Repository Url: https://github.com/deepseek-ai/DeepSeek-LLM
 
-Repository Owner: [AlessandroZ](https://github.com/AlessandroZ)
+Repository Owner: [deepseek-ai](https://github.com/deepseek-ai)
 
-Description: Credentials recovery project
+Description: DeepSeek LLM: Let there be answers
 
-**Stars:** 11096 / **Created at:** 2015-02-16 / **Last commit:** 2026-11-19
-
-----
-
-### [Lazytainer](https://github.com/vmorganp/Lazytainer)
-
-Repository Url: https://github.com/vmorganp/Lazytainer
-
-Repository Owner: [vmorganp](https://github.com/vmorganp)
-
-Description: Docker container lazy loading 
-
-**Stars:** 780 / **Created at:** 2021-10-13 / **Last commit:** 2026-11-19
-
-**Topics:** #container #container-image #docker #docker-compose #docker-container #dockerfile #energy-efficiency #go #golang #greenit #hacktoberfest #hacktoberfest2021 #lazy #lazy-loading #lazyload #self-hosted #sustainability
+**Stars:** 7287 / **Created at:** 2023-11-29 / **Last commit:** 2026-11-28
 
 ----
 
-### [Legendary_OSINT](https://github.com/K2SOsint/Legendary_OSINT)
+### [EverOS](https://github.com/EverMind-AI/EverOS)
 
-Repository Url: https://github.com/K2SOsint/Legendary_OSINT
+Repository Url: https://github.com/EverMind-AI/EverOS
 
-Repository Owner: [K2SOsint](https://github.com/K2SOsint)
+Repository Owner: [EverMind-AI](https://github.com/EverMind-AI)
 
-Description: A list of OSINT tools & resources for (fraud-)investigators, CTI-analysts, KYC, AML and more. 
+Description: One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.
 
-**Stars:** 1820 / **Created at:** 2025-09-12 / **Last commit:** 2026-11-19
+**Stars:** 14019 / **Created at:** 2025-10-28 / **Last commit:** 2026-11-28
 
-**Topics:** #cti #cyberthreatintelligence #osint #osint-tools-list #socmint
-
-----
-
-### [LidAngleSensor](https://github.com/samhenrigold/LidAngleSensor)
-
-Repository Url: https://github.com/samhenrigold/LidAngleSensor
-
-Repository Owner: [samhenrigold](https://github.com/samhenrigold)
-
-Description: tfw when you when your lid when uhh angle your lid sensor
-
-**Stars:** 4254 / **Created at:** 2025-09-06 / **Last commit:** 2026-11-18
+**Topics:** #agent-memory #agentic-ai #ai #chats #clawdbot #clawdbot-skill #deepseek-harness #dsh #dsh-plugin #llm #long-term-memory #mcp #memory #memory-management #python3 #rag #skills
 
 ----
 
-### [MeloTTS](https://github.com/myshell-ai/MeloTTS)
+### [FlightPathAnalysis](https://github.com/Flight-Path-Analysis/FlightPathAnalysis)
 
-Repository Url: https://github.com/myshell-ai/MeloTTS
+Repository Url: https://github.com/Flight-Path-Analysis/FlightPathAnalysis
 
-Repository Owner: [myshell-ai](https://github.com/myshell-ai)
+Repository Owner: [Flight-Path-Analysis](https://github.com/Flight-Path-Analysis)
 
-Description: High-quality multi-lingual text-to-speech library by MyShell.ai. Support English, Spanish, French, Chinese, Japanese and Korean.
+Description: ✈️ A project to download and interpret historical flights and weather data, and trains a ML model to predict fuel consumption based on weather conditions on takeoff. Created for the Erdös Institute Data Science Bootcamp
 
-**Stars:** 7725 / **Created at:** 2024-02-19 / **Last commit:** 2026-11-19
-
-**Topics:** #chinese #english #french #japanese #korean #multilingual #spanish #text-to-speech #tts
+**Stars:** 3 / **Created at:** 2023-09-06 / **Last commit:** 2026-04-15
 
 ----
 
-### [NetSoc_OSINT](https://github.com/XDeadHackerX/NetSoc_OSINT)
+### [FlipperDB](https://github.com/GaelHF/FlipperDB)
 
-Repository Url: https://github.com/XDeadHackerX/NetSoc_OSINT
+Repository Url: https://github.com/GaelHF/FlipperDB
 
-Repository Owner: [XDeadHackerX](https://github.com/XDeadHackerX)
+Repository Owner: [GaelHF](https://github.com/GaelHF)
 
-Description: Tool focused on extracting information from an account in different Social Networks / Herramienta enfocada a extraer información de una cuenta en diversas Redes Sociales, SIN usar nuestra Cuenta, NI API y SIN Límite. [NO ME HAGO RESPONSABLE DEL MAL USO DE ESTA HERRAMIENTA] 
+Description: Flipper Zero File Database
 
-**Stars:** 530 / **Created at:** 2022-11-30 / **Last commit:** 2026-11-19
+**Stars:** 26 / **Created at:** 2024-04-28 / **Last commit:** 2026-10-31
 
-**Topics:** #cibersecurity #github #github-scraper #hacking #information-gathering #instagram #instagram-scraper #metadata #osint #osint-tool #social-engineering #social-media #spy #telegram #telegram-scraper #tiktok #tiktok-scraper #twitch #twitter
-
-----
-
-### [Netryx-Astra-V2-Geolocation-Tool](https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool)
-
-Repository Url: https://github.com/sparkyniner/Netryx-Astra-V2-Geolocation-Tool
-
-Repository Owner: [sparkyniner](https://github.com/sparkyniner)
-
-Description: The world's most sophisticated street level image geolocation software
-
-**Stars:** 1114 / **Created at:** 2026-03-22 / **Last commit:** 2026-11-18
+**Topics:** #badusb #bluetooth #database #flipper #flipper-zero #flipperzero #infrared #nfc #rfid #subghz
 
 ----
 
-### [OSINT-HUB-FR](https://github.com/Anadema/OSINT-HUB-FR)
+### [GPOHunter](https://github.com/PShlyundin/GPOHunter)
 
-Repository Url: https://github.com/Anadema/OSINT-HUB-FR
+Repository Url: https://github.com/PShlyundin/GPOHunter
 
-Repository Owner: [Anadema](https://github.com/Anadema)
+Repository Owner: [PShlyundin](https://github.com/PShlyundin)
 
-Description: OSINT datatabase (France / Internationale)
+Description: A security assessment tool for analyzing Active Directory Group Policy Objects (GPOs) to identify misconfigurations and vulnerabilities
 
-**Stars:** 52 / **Created at:** 2025-10-03 / **Last commit:** 2026-11-18
-
-**Topics:** #osint #osint-resources
+**Stars:** 332 / **Created at:** 2024-11-18 / **Last commit:** 2026-11-25
 
 ----
 
-### [OSINT-Tools-Azerbaijan](https://github.com/paulpogoda/OSINT-Tools-Azerbaijan)
+### [H4X-Tools](https://github.com/vil/H4X-Tools)
 
-Repository Url: https://github.com/paulpogoda/OSINT-Tools-Azerbaijan
+Repository Url: https://github.com/vil/H4X-Tools
 
-Repository Owner: [paulpogoda](https://github.com/paulpogoda)
+Repository Owner: [vil](https://github.com/vil)
 
-Description: A list of OSINT resources and tools that may be useful to you when conducting investigations related to the Republic of Azerbaijan
+Description: A modular, terminal-based toolkit for OSINT, reconnaissance, and scraping - built in Python, runs on Linux and Windows.
 
-**Stars:** 7 / **Created at:** 2024-12-11 / **Last commit:** 2026-10-24
+**Stars:** 857 / **Created at:** 2022-04-18 / **Last commit:** 2026-11-27
 
-----
-
-### [OSINT-Tools-Belarus](https://github.com/paulpogoda/OSINT-Tools-Belarus)
-
-Repository Url: https://github.com/paulpogoda/OSINT-Tools-Belarus
-
-Repository Owner: [paulpogoda](https://github.com/paulpogoda)
-
-Description: A list of OSINT resources and tools that may be useful to you when conducting investigations related to the Republic of Belarus
-
-**Stars:** 1 / **Created at:** 2024-12-29 / **Last commit:** 2025-05-21
+**Topics:** #dirbuster #email-osint #h4x-tools #hacking #hacktools #igscraper #instagram #ip-scanner #linux #maigret #osint #phone-number #port-scanner #proxy #python #python-script #python3 #tools #webscraping #websearch
 
 ----
 
-### [OpenMythos](https://github.com/kyegomez/OpenMythos)
+### [Ip-Tracer](https://github.com/Achik-Ahmed/Ip-Tracer)
 
-Repository Url: https://github.com/kyegomez/OpenMythos
+Repository Url: https://github.com/Achik-Ahmed/Ip-Tracer
 
-Repository Owner: [kyegomez](https://github.com/kyegomez)
+Repository Owner: [Achik-Ahmed](https://github.com/Achik-Ahmed)
 
-Description: A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.
+Description: A basic Termux IP address tracer tool that can fetch all publicly available information about an IP address...
 
-**Stars:** 14931 / **Created at:** 2026-04-18 / **Last commit:** 2026-11-19
+**Stars:** 31 / **Created at:** 2024-06-12 / **Last commit:** 2026-11-21
 
-**Topics:** #ai #anthropic #attention #claude #claude-ai #claude-code #claude-code-plugin #claude-mythos #claude-sonnet #deepmind #gpt-5 #gpt-7 #jax #looped-transformers #ml #pytorch #sonnet #torch
-
-----
-
-### [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate)
-
-Repository Url: https://github.com/PDFMathTranslate/PDFMathTranslate
-
-Repository Owner: [PDFMathTranslate](https://github.com/PDFMathTranslate)
-
-Description: [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero
-
-**Stars:** 38536 / **Created at:** 2024-09-06 / **Last commit:** 2026-11-19
-
-**Topics:** #chinese #document #edit #english #japanese #korean #latex #math #mcp #modify #obsidian #openai #pdf #pdf2zh #python #russian #translate #translation #zotero
+**Topics:** #ip-address-tracer #ip-address-tracker #ip-tracer #ip-tracker #termux-ip-address #termux-ip-geolocation #termux-ip-grabber #termux-ip-scanner #termux-ip-tracer #termux-ip-tracker
 
 ----
 
-### [Podroid](https://github.com/ExTV/Podroid)
+### [OSINT-Github-profiles](https://github.com/cipher387/OSINT-Github-profiles)
 
-Repository Url: https://github.com/ExTV/Podroid
-
-Repository Owner: [ExTV](https://github.com/ExTV)
-
-Description: A rootless Android app that boots Alpine Linux: run containers (Podman/Docker/LXC) and GUI desktop apps.
-
-**Stars:** 3886 / **Created at:** 2026-03-16 / **Last commit:** 2026-11-19
-
-**Topics:** #android-app #android-virtualization-framework #linux #shell #virtual-machine
-
-----
-
-### [PortMaster-New](https://github.com/PortsMaster/PortMaster-New)
-
-Repository Url: https://github.com/PortsMaster/PortMaster-New
-
-Repository Owner: [PortsMaster](https://github.com/PortsMaster)
-
-Description: New PortMaster repo
-
-**Stars:** 416 / **Created at:** 2023-12-10 / **Last commit:** 2026-11-19
-
-----
-
-### [Proxy](https://github.com/bash-bunny/Proxy)
-
-Repository Url: https://github.com/bash-bunny/Proxy
-
-Repository Owner: [bash-bunny](https://github.com/bash-bunny)
-
-Description: Tool for search proxies
-
-**Stars:** 1 / **Created at:** 2019-06-22 / **Last commit:** 2023-10-01
-
-----
-
-### [Python-programming-exercises](https://github.com/zhiwehu/Python-programming-exercises)
-
-Repository Url: https://github.com/zhiwehu/Python-programming-exercises
-
-Repository Owner: [zhiwehu](https://github.com/zhiwehu)
-
-Description: 100+ Python challenging programming exercises
-
-**Stars:** 29925 / **Created at:** 2012-06-14 / **Last commit:** 2026-11-19
-
-----
-
-### [SearchPhone](https://github.com/HackUnderway/SearchPhone)
-
-Repository Url: https://github.com/HackUnderway/SearchPhone
-
-Repository Owner: [HackUnderway](https://github.com/HackUnderway)
-
-Description: Phone number OSINT toolkit with multi-API search (Google, GitHub, Numverify, Reddit, DuckDuckGo), Hudson Rock infostealer intelligence, and automatic report generation.
-
-**Stars:** 2172 / **Created at:** 2024-11-12 / **Last commit:** 2026-11-19
-
-**Topics:** #api-scraping #cybersecurity #github-search #hackunderway #hudsonrock #infosec #osint #osint-tool #phone-number #phoneosint #python #searchphone
-
-----
-
-### [SecLists](https://github.com/hisxo/SecLists)
-
-Repository Url: https://github.com/hisxo/SecLists
-
-Repository Owner: [hisxo](https://github.com/hisxo)
-
-Description: SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
-
-**Stars:** 9 / **Created at:** 2019-08-03 / **Last commit:** 2026-01-12
-
-----
-
-### [SimpleMem](https://github.com/aiming-lab/SimpleMem)
-
-Repository Url: https://github.com/aiming-lab/SimpleMem
-
-Repository Owner: [aiming-lab](https://github.com/aiming-lab)
-
-Description: [ICML'26] SimpleMem: Efficient Lifelong Memory for LLM Agents — Text & Multimodal
-
-**Stars:** 3884 / **Created at:** 2026-01-01 / **Last commit:** 2026-11-18
-
-**Topics:** #agent #audio #compression #knowledge-graph #lifelong-memory #llm #mcp #memory #multimodal #python #rag #retrieval #semantic-search #simplemem #video #vision
-
-----
-
-### [Speech-to-Text-Russian](https://github.com/SergeyShk/Speech-to-Text-Russian)
-
-Repository Url: https://github.com/SergeyShk/Speech-to-Text-Russian
-
-Repository Owner: [SergeyShk](https://github.com/SergeyShk)
-
-Description: Распознавание русской речи: библиотека Python, CLI stt-ru, веб-интерфейс с REST API и Docker-образ на модели GigaAM-v3.
-
-**Stars:** 354 / **Created at:** 2019-09-14 / **Last commit:** 2026-11-13
-
-**Topics:** #asr #gigaam #onnx #russian-specific #speaker-diarization #speech-recognition #speech-to-text #subtitles #transcription
-
-----
-
-### [TeleParser](https://github.com/artmih24/TeleParser)
-
-Repository Url: https://github.com/artmih24/TeleParser
-
-Repository Owner: [artmih24](https://github.com/artmih24)
-
-Description: Simple parser for Telegram chats and channels with lemmatizer. Writes data in JSON, CSV and MongoDB. Your Telegram token required!
-
-**Stars:** 152 / **Created at:** 2021-12-13 / **Last commit:** 2026-11-16
-
-----
-
-### [Telegram-Drive](https://github.com/caamer20/Telegram-Drive)
-
-Repository Url: https://github.com/caamer20/Telegram-Drive
-
-Repository Owner: [caamer20](https://github.com/caamer20)
-
-Description: Turn your Telegram account into an unlimited, secure cloud storage drive. an Open-source desktop app built with Tauri, Rust, and React.
-
-**Stars:** 5787 / **Created at:** 2026-01-23 / **Last commit:** 2026-11-19
-
-**Topics:** #open-source #react #rust #tauri #telegram #telegramapi #typescript
-
-----
-
-### [UFO-Sightings](https://github.com/wlouie1/UFO-Sightings)
-
-Repository Url: https://github.com/wlouie1/UFO-Sightings
-
-Repository Owner: [wlouie1](https://github.com/wlouie1)
-
-Description: Explore over 80K reports of UFO sightings around the world, collected from 1906 - 2014 by the National UFO Reporting Center.
-
-**Stars:** 48 / **Created at:** 2020-05-14 / **Last commit:** 2025-12-05
-
-----
-
-### [account-recovery-assistant](https://github.com/bortoq/account-recovery-assistant)
-
-Repository Url: https://github.com/bortoq/account-recovery-assistant
-
-Repository Owner: [bortoq](https://github.com/bortoq)
-
-Description: A safe guided assistant for recovering rightful account access through official recovery channels.
-
-**Stars:** 12 / **Created at:** 2026-06-19 / **Last commit:** 2026-11-02
-
-----
-
-### [autoscraper](https://github.com/alirezamika/autoscraper)
-
-Repository Url: https://github.com/alirezamika/autoscraper
-
-Repository Owner: [alirezamika](https://github.com/alirezamika)
-
-Description: A Smart, Automatic, Fast and Lightweight Web Scraper for Python
-
-**Stars:** 8099 / **Created at:** 2020-08-31 / **Last commit:** 2026-11-19
-
-**Topics:** #ai #artificial-intelligence #automation #crawler #machine-learning #python #scrape #scraper #scraping #web-scraping #webautomation #webscraping
-
-----
-
-### [awsScrape](https://github.com/jhaddix/awsScrape)
-
-Repository Url: https://github.com/jhaddix/awsScrape
-
-Repository Owner: [jhaddix](https://github.com/jhaddix)
-
-Description: A tool to scrape the AWS ranges looking for a keyword in SSL certificate data.
-
-**Stars:** 237 / **Created at:** 2023-03-18 / **Last commit:** 2026-11-05
-
-----
-
-### [basecrack](https://github.com/mufeedvh/basecrack)
-
-Repository Url: https://github.com/mufeedvh/basecrack
-
-Repository Owner: [mufeedvh](https://github.com/mufeedvh)
-
-Description: Decode All Bases - Base Scheme Decoder
-
-**Stars:** 588 / **Created at:** 2019-06-23 / **Last commit:** 2026-11-10
-
-**Topics:** #base #base16 #base32 #base58 #base64 #bugbounty #capture-the-flag #cryptography #cryptography-project #cryptography-tools #ctf #ctf-tools #decode #decode-strings #decoder #decoders #encoder-decoder #infosec #python #tool
-
-----
-
-### [bg-remove](https://github.com/addyosmani/bg-remove)
-
-Repository Url: https://github.com/addyosmani/bg-remove
-
-Repository Owner: [addyosmani](https://github.com/addyosmani)
-
-Description: Free image background removal - private, client-side and powered by Transformers.js
-
-**Stars:** 1037 / **Created at:** 2024-11-01 / **Last commit:** 2026-11-18
-
-**Topics:** #background-image #background-image-remover #background-remover #images
-
-----
-
-### [bot](https://github.com/GramAddict/bot)
-
-Repository Url: https://github.com/GramAddict/bot
-
-Repository Owner: [GramAddict](https://github.com/GramAddict)
-
-Description: Completely free and open-source human-like Instagram bot. Powered by UIAutomator2 and compatible with basically any Android device 5.0+ that can run Instagram - real or emulated.
-
-**Stars:** 1681 / **Created at:** 2020-10-29 / **Last commit:** 2026-11-18
-
-**Topics:** #adb #android #automatic #automation #automator #bot #emulator #follow #followers #gramaddict #instagram #instagram-bot #interaction #like #python #scraper #script #telegram-reports #uia2
-
-----
-
-### [byob](https://github.com/malwaredllc/byob)
-
-Repository Url: https://github.com/malwaredllc/byob
-
-Repository Owner: [malwaredllc](https://github.com/malwaredllc)
-
-Description: An open-source post-exploitation framework for students, researchers and developers.
-
-**Stars:** 9522 / **Created at:** 2017-12-18 / **Last commit:** 2026-11-19
-
-**Topics:** #encrypted-connections #no-dependencies #platform-independent #post-exploitation #reverse-shells
-
-----
-
-### [caronte](https://github.com/eciavatta/caronte)
-
-Repository Url: https://github.com/eciavatta/caronte
-
-Repository Owner: [eciavatta](https://github.com/eciavatta)
-
-Description: A tool to analyze the network flow during attack/defence Capture the Flag competitions
-
-**Stars:** 654 / **Created at:** 2020-04-01 / **Last commit:** 2026-10-30
-
-**Topics:** #attack-defense #capture-the-flag #ctf-tools #network-analysis #tcp-reassembly #traffic-analyzer
-
-----
-
-### [cheatsheets](https://github.com/cipher387/cheatsheets)
-
-Repository Url: https://github.com/cipher387/cheatsheets
+Repository Url: https://github.com/cipher387/OSINT-Github-profiles
 
 Repository Owner: [cipher387](https://github.com/cipher387)
 
-Description: High quality and text versions of cheat sheets from Cyber Detective Twitter
+Description: A list of Github users who distribute tools and tutorials on OSINT (as well as hacking, pentest, and forensics)
 
-**Stars:** 770 / **Created at:** 2024-03-03 / **Last commit:** 2026-11-16
-
-**Topics:** #cheatsheet #cheatsheets #linux #osint #python #socmint
+**Stars:** 120 / **Created at:** 2021-11-03 / **Last commit:** 2026-11-23
 
 ----
 
-### [context7](https://github.com/upstash/context7)
+### [OSINT-Tools-India](https://github.com/paulpogoda/OSINT-Tools-India)
 
-Repository Url: https://github.com/upstash/context7
+Repository Url: https://github.com/paulpogoda/OSINT-Tools-India
 
-Repository Owner: [upstash](https://github.com/upstash)
+Repository Owner: [paulpogoda](https://github.com/paulpogoda)
 
-Description: Context7 Platform -- Up-to-date docs for AI agents
+Description: A list of OSINT resources and tools that may be useful to you when conducting investigations related to the Republic of India
 
-**Stars:** 65133 / **Created at:** 2025-03-26 / **Last commit:** 2026-11-19
+**Stars:** 65 / **Created at:** 2025-01-30 / **Last commit:** 2026-11-19
 
-**Topics:** #llm #mcp #mcp-server #vibe-coding
-
-----
-
-### [ct-exposer](https://github.com/chris408/ct-exposer)
-
-Repository Url: https://github.com/chris408/ct-exposer
-
-Repository Owner: [chris408](https://github.com/chris408)
-
-Description: An OSINT tool that discovers sub-domains by searching Certificate Transparency logs
-
-**Stars:** 489 / **Created at:** 2018-09-04 / **Last commit:** 2026-11-10
+**Topics:** #data #fact-checking #osint #osint-tools
 
 ----
 
-### [dirspider](https://github.com/alealeluyah/dirspider)
+### [OSINT-Tools-Lithuania](https://github.com/paulpogoda/OSINT-Tools-Lithuania)
 
-Repository Url: https://github.com/alealeluyah/dirspider
+Repository Url: https://github.com/paulpogoda/OSINT-Tools-Lithuania
 
-Repository Owner: [alealeluyah](https://github.com/alealeluyah)
+Repository Owner: [paulpogoda](https://github.com/paulpogoda)
 
-Description: Bash script automating directory brute forcing and crawling/spider. 
+Description: A list of OSINT resources and tools that may be useful when conducting investigations related to Lithuania
 
-**Stars:** 8 / **Created at:** 2023-05-25 / **Last commit:** 2026-01-22
+**Stars:** 4 / **Created at:** 2025-04-28 / **Last commit:** 2026-10-24
+
+----
+
+### [OSINT-timeline](https://github.com/Dutchosintguy/OSINT-timeline)
+
+Repository Url: https://github.com/Dutchosintguy/OSINT-timeline
+
+Repository Owner: [Dutchosintguy](https://github.com/Dutchosintguy)
+
+Description: Tool to build and export timelines
+
+**Stars:** 35 / **Created at:** 2024-08-21 / **Last commit:** 2026-06-22
+
+----
+
+### [POSTDump](https://github.com/YOLOP0wn/POSTDump)
+
+Repository Url: https://github.com/YOLOP0wn/POSTDump
+
+Repository Owner: [YOLOP0wn](https://github.com/YOLOP0wn)
+
+Description: No project description
+
+**Stars:** 347 / **Created at:** 2023-09-13 / **Last commit:** 2026-10-20
+
+----
+
+### [Pentera](https://github.com/moktarbakay/Pentera)
+
+Repository Url: https://github.com/moktarbakay/Pentera
+
+Repository Owner: [moktarbakay](https://github.com/moktarbakay)
+
+Description: Pentera is an interactive Bash-based installer that gives you instant access to 150+ powerful cybersecurity and penetration testing tools with a single command.
+
+**Stars:** 6 / **Created at:** 2025-06-11 / **Last commit:** 2026-11-02
+
+----
+
+### [PhantomTap](https://github.com/Krishita17/PhantomTap)
+
+Repository Url: https://github.com/Krishita17/PhantomTap
+
+Repository Owner: [Krishita17](https://github.com/Krishita17)
+
+Description: A Flipper Zero that stops guessing and starts reasoning: ML-guided RFID/NFC fuzzing & access-control auditing that turns raw card reads into a prioritized, explainable security assessment. Defensive-use only.
+
+**Stars:** 28 / **Created at:** 2026-08-16 / **Last commit:** 2026-11-11
+
+**Topics:** #access-control #active-learning #anomaly-detection #attack-graph #bayesian #counter-surveillance #defensive-security #flipper-zero #hardware-hacking #information-theory #mifare #nfc #osint #physical-security #privacy #purple-team #rfid #security-audit #threat-detection #wiegand
+
+----
+
+### [PolyCut](https://github.com/IridiumIO/PolyCut)
+
+Repository Url: https://github.com/IridiumIO/PolyCut
+
+Repository Owner: [IridiumIO](https://github.com/IridiumIO)
+
+Description: PolyCut is an open-source Cricut alternative that turns 3D printers and other GCode-compatible machines into vinyl cutters, plotters and more. Import SVGs or images and generate GCode for pens, knives, foil tools and other attachments.
+
+**Stars:** 272 / **Created at:** 2024-01-19 / **Last commit:** 2026-11-28
+
+**Topics:** #3d-printing #dotnet #dotnet-10 #drawing #foiling #gcode #gcode-generation #plotter #svg #vinyl-cutter #windows-11
+
+----
+
+### [Powerful-Plugins](https://github.com/Hack-with-Github/Powerful-Plugins)
+
+Repository Url: https://github.com/Hack-with-Github/Powerful-Plugins
+
+Repository Owner: [Hack-with-Github](https://github.com/Hack-with-Github)
+
+Description: Powerful plugins and add-ons for hackers
+
+**Stars:** 920 / **Created at:** 2016-04-29 / **Last commit:** 2026-11-25
+
+**Topics:** #burpsuite #firefox #ida #immunity #ollydbg #osint #threatintel #volatility-framework
+
+----
+
+### [ScrapeServ](https://github.com/goodreasonai/ScrapeServ)
+
+Repository Url: https://github.com/goodreasonai/ScrapeServ
+
+Repository Owner: [goodreasonai](https://github.com/goodreasonai)
+
+Description: A self-hosted API that takes a URL and returns a file with browser screenshots.
+
+**Stars:** 1174 / **Created at:** 2025-02-05 / **Last commit:** 2026-11-19
+
+----
+
+### [ShadowFinder](https://github.com/bellingcat/ShadowFinder)
+
+Repository Url: https://github.com/bellingcat/ShadowFinder
+
+Repository Owner: [bellingcat](https://github.com/bellingcat)
+
+Description: Find possible locations of shadows around the world
+
+**Stars:** 633 / **Created at:** 2024-05-01 / **Last commit:** 2026-11-27
+
+**Topics:** #command-line #geolocation #notebook #open-source-research #python
+
+----
+
+### [StegoScan](https://github.com/LCBOWER33/StegoScan)
+
+Repository Url: https://github.com/LCBOWER33/StegoScan
+
+Repository Owner: [LCBOWER33](https://github.com/LCBOWER33)
+
+Description: No project description
+
+**Stars:** 109 / **Created at:** 2025-03-05 / **Last commit:** 2026-11-19
+
+----
+
+### [TEx](https://github.com/guibacellar/TEx)
+
+Repository Url: https://github.com/guibacellar/TEx
+
+Repository Owner: [guibacellar](https://github.com/guibacellar)
+
+Description: Telegram Monitor
+
+**Stars:** 372 / **Created at:** 2021-09-29 / **Last commit:** 2026-11-20
+
+----
+
+### [TLDHunt](https://github.com/yuyudhn/TLDHunt)
+
+Repository Url: https://github.com/yuyudhn/TLDHunt
+
+Repository Owner: [yuyudhn](https://github.com/yuyudhn)
+
+Description: Domain Availability Checker
+
+**Stars:** 185 / **Created at:** 2023-04-27 / **Last commit:** 2026-11-24
+
+**Topics:** #bash #redteaming #whois
+
+----
+
+### [TheTimeMachine](https://github.com/anmolksachan/TheTimeMachine)
+
+Repository Url: https://github.com/anmolksachan/TheTimeMachine
+
+Repository Owner: [anmolksachan](https://github.com/anmolksachan)
+
+Description: Weaponizing WaybackUrls for Recon, BugBounties , OSINT, Sensitive Endpoints and what not
+
+**Stars:** 559 / **Created at:** 2022-01-23 / **Last commit:** 2026-11-19
+
+**Topics:** #automate #bugbounty #fuzzer #fuzzing #jira #lfi #openredirect #osint #parameter #scanner #xss
+
+----
+
+### [Threat-Research-with-Obsidian-for-SOC-Analysts](https://github.com/malleVF/Threat-Research-with-Obsidian-for-SOC-Analysts)
+
+Repository Url: https://github.com/malleVF/Threat-Research-with-Obsidian-for-SOC-Analysts
+
+Repository Owner: [malleVF](https://github.com/malleVF)
+
+Description: Enrich your investigations on IPs, Domains etc. with OSINT
+
+**Stars:** 100 / **Created at:** 2024-03-29 / **Last commit:** 2026-11-19
+
+----
+
+### [UART_Terminal](https://github.com/cool4uma/UART_Terminal)
+
+Repository Url: https://github.com/cool4uma/UART_Terminal
+
+Repository Owner: [cool4uma](https://github.com/cool4uma)
+
+Description: Uart terminal for Flipper Zero
+
+**Stars:** 173 / **Created at:** 2023-01-07 / **Last commit:** 2026-11-03
+
+**Topics:** #console #flipper-plugin #flipperzero #openwrt #rs232 #shell #uart #uart-interface #uart-terminal
+
+----
+
+### [Website-OSINT](https://github.com/The-Osint-Toolbox/Website-OSINT)
+
+Repository Url: https://github.com/The-Osint-Toolbox/Website-OSINT
+
+Repository Owner: [The-Osint-Toolbox](https://github.com/The-Osint-Toolbox)
+
+Description: You will find a wealth of resources to help with your Website investigations.
+
+**Stars:** 289 / **Created at:** 2023-04-01 / **Last commit:** 2026-11-17
+
+**Topics:** #analytics #archive #archives #dns #domain #favicon #hosting #ip #osint #security #url #website #whois
+
+----
+
+### [Xerror](https://github.com/Chudry/Xerror)
+
+Repository Url: https://github.com/Chudry/Xerror
+
+Repository Owner: [Chudry](https://github.com/Chudry)
+
+Description: fully automated pentesting tool
+
+**Stars:** 520 / **Created at:** 2019-08-16 / **Last commit:** 2026-11-27
+
+**Topics:** #cve2exploit #exploitation #gui #msf #pentesting #python #xerror
+
+----
+
+### [YaSeeker](https://github.com/HowToFind-bot/YaSeeker)
+
+Repository Url: https://github.com/HowToFind-bot/YaSeeker
+
+Repository Owner: [HowToFind-bot](https://github.com/HowToFind-bot)
+
+Description: Yandex OSINT tool
+
+**Stars:** 226 / **Created at:** 2021-01-30 / **Last commit:** 2026-11-27
+
+**Topics:** #osint #yandex #yandex-api
+
+----
+
+### [aimux](https://github.com/arcships/aimux)
+
+Repository Url: https://github.com/arcships/aimux
+
+Repository Owner: [arcships](https://github.com/arcships)
+
+Description: Unified LLM access layer in Rust — one API for 325 AI providers. 统一 LLM 服务接入层：一套 API 接入 325 家 AI 服务商。
+
+**Stars:** 297 / **Created at:** 2026-07-28 / **Last commit:** 2026-11-27
+
+**Topics:** #ai #c #flutter #go #java #kotlin #llm #llm-api #llm-providers #nodejs #openai-compatible #python #rust #swift
+
+----
+
+### [automation-bash-scripts](https://github.com/grv231/automation-bash-scripts)
+
+Repository Url: https://github.com/grv231/automation-bash-scripts
+
+Repository Owner: [grv231](https://github.com/grv231)
+
+Description: A collection of BASH-Python scripts for different scenarios using loops, field processors and clever commands.
+
+**Stars:** 32 / **Created at:** 2018-05-23 / **Last commit:** 2026-11-19
+
+**Topics:** #automation-script #bash #bash-script
+
+----
+
+### [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy)
+
+Repository Url: https://github.com/mattprusak/autoresearch-genealogy
+
+Repository Owner: [mattprusak](https://github.com/mattprusak)
+
+Description: Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
+
+**Stars:** 1199 / **Created at:** 2026-03-18 / **Last commit:** 2026-11-26
+
+----
+
+### [babelfish.ai](https://github.com/supabase-community/babelfish.ai)
+
+Repository Url: https://github.com/supabase-community/babelfish.ai
+
+Repository Owner: [supabase-community](https://github.com/supabase-community)
+
+Description: A realtime live transcription and translation app built with Huggingface Transformer.js and Supabase Realtime.
+
+**Stars:** 463 / **Created at:** 2024-07-31 / **Last commit:** 2026-11-20
+
+----
+
+### [blinko](https://github.com/blinkospace/blinko)
+
+Repository Url: https://github.com/blinkospace/blinko
+
+Repository Owner: [blinkospace](https://github.com/blinkospace)
+
+Description: An open-source, self-hosted personal AI note tool prioritizing privacy, built using TypeScript .
+
+**Stars:** 11255 / **Created at:** 2024-10-23 / **Last commit:** 2026-11-27
+
+**Topics:** #markdown #memos #nextjs #notebook #openai #postgres #react #self-hosted
+
+----
+
+### [chokidar](https://github.com/paulmillr/chokidar)
+
+Repository Url: https://github.com/paulmillr/chokidar
+
+Repository Owner: [paulmillr](https://github.com/paulmillr)
+
+Description: Minimal and efficient cross-platform file watching library
+
+**Stars:** 12277 / **Created at:** 2012-04-20 / **Last commit:** 2026-11-28
+
+**Topics:** #chokidar #filesystem #fsevents #nodejs #watch-files #watcher
+
+----
+
+### [city2graph](https://github.com/c2g-dev/city2graph)
+
+Repository Url: https://github.com/c2g-dev/city2graph
+
+Repository Owner: [c2g-dev](https://github.com/c2g-dev)
+
+Description: Transform geospatial relations into graphs for Graph Neural Networks and spatial network analysis
+
+**Stars:** 2058 / **Created at:** 2025-01-17 / **Last commit:** 2026-11-27
+
+**Topics:** #city2graph #geoai #geographic-data-science #geographical-information-system #geospatial #geospatial-analysis #gis #gnn #good-first-issue #graph-neural-networks #graph-representation-learning #mobility #network-analysis #overturemaps #python #pytorch-geometric #spatial-analysis #transportation #urban #urban-morphometrics
+
+----
+
+### [cmux](https://github.com/manaflow-ai/cmux)
+
+Repository Url: https://github.com/manaflow-ai/cmux
+
+Repository Owner: [manaflow-ai](https://github.com/manaflow-ai)
+
+Description: Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
+
+**Stars:** 29002 / **Created at:** 2026-01-28 / **Last commit:** 2026-11-28
+
+**Topics:** #amp #claude-code #cli #codex #coding-agents #gemini #ghostty #macos #multiplexer #multitasking #opencode #organization #parallel-agents #programmability #terminal #terminal-multiplexer #tmux #workspace-manager
+
+----
+
+### [codeburn](https://github.com/getagentseal/codeburn)
+
+Repository Url: https://github.com/getagentseal/codeburn
+
+Repository Owner: [getagentseal](https://github.com/getagentseal)
+
+Description: Free, local tool to track AI coding token usage and cost across 37 tools and agents (Claude Code, Cursor, Codex, Gemini and more), by model, project, and task. npx codeburn
+
+**Stars:** 11938 / **Created at:** 2026-04-13 / **Last commit:** 2026-11-28
+
+**Topics:** #ai-coding #claude-code #cli #codex #cost-tracking #cursor-ide #developer-tools #menubar #observability #terminal-ui #token-usage #web-dashboard
+
+----
+
+### [core](https://github.com/openremote/core)
+
+Repository Url: https://github.com/openremote/core
+
+Repository Owner: [openremote](https://github.com/openremote)
+
+Description: 100% open-source IoT Platform - Integrate your devices, add intelligence, build custom apps
+
+**Stars:** 2198 / **Created at:** 2016-02-03 / **Last commit:** 2026-11-27
+
+**Topics:** #asset-management #building #dashboard #dataplatform #device-management #edge-computing #energy #energy-management #energy-monitor #fleet-management #fleet-telematics #iot #iot-application #iot-platform #modbus #mqtt #mqtt-broker #ota-update #rules-engine #smartcity
+
+----
+
+### [devops-ai-guidelines](https://github.com/VersusControl/devops-ai-guidelines)
+
+Repository Url: https://github.com/VersusControl/devops-ai-guidelines
+
+Repository Owner: [VersusControl](https://github.com/VersusControl)
+
+Description: First AI Journey for DevOps - with comprehensive learning paths, practical tips, and enterprise guidelines
+
+**Stars:** 1576 / **Created at:** 2025-07-20 / **Last commit:** 2026-11-27
+
+**Topics:** #agentic-ai #ai #ai-agent #amazon-web-services #artificial-intelligence #aws #cloud #copilot #devops #devops-learning #go #golang #langchain #mcp #openclaw #project-management #prompt-engineering #roadmap
+
+----
+
+### [diffdeck](https://github.com/KnockOutEZ/diffdeck)
+
+Repository Url: https://github.com/KnockOutEZ/diffdeck
+
+Repository Owner: [KnockOutEZ](https://github.com/KnockOutEZ)
+
+Description: DiffDeck: 🚀 Streamline Code Reviews and Collaboration with Smart Diffs, Security Scans, and AI-Ready Outputs!
+
+**Stars:** 50 / **Created at:** 2024-12-30 / **Last commit:** 2026-11-19
+
+**Topics:** #ai #go #golang #llm
+
+----
+
+### [diskonaut](https://github.com/imsnif/diskonaut)
+
+Repository Url: https://github.com/imsnif/diskonaut
+
+Repository Owner: [imsnif](https://github.com/imsnif)
+
+Description: Terminal disk space navigator 🔭
+
+**Stars:** 3168 / **Created at:** 2020-02-22 / **Last commit:** 2026-11-25
+
+**Topics:** #cli #disk-space #navigator #terminal #visualization
+
+----
+
+### [domain_audit](https://github.com/0xJs/domain_audit)
+
+Repository Url: https://github.com/0xJs/domain_audit
+
+Repository Owner: [0xJs](https://github.com/0xJs)
+
+Description: Audit tool for Active Directory. Automates a lot of checks from a pentester perspective.
+
+**Stars:** 180 / **Created at:** 2022-03-07 / **Last commit:** 2026-11-26
+
+----
+
+### [dora](https://github.com/lapalap/dora)
+
+Repository Url: https://github.com/lapalap/dora
+
+Repository Owner: [lapalap](https://github.com/lapalap)
+
+Description: GitHub repository for DORA: Data-agnOstic Representation Analysis paper. DORA allows to find outlier representations in Deep Neural Networks.
+
+**Stars:** 28 / **Created at:** 2022-04-27 / **Last commit:** 2026-09-17
+
+**Topics:** #deep-learning #explainable-ai #machine-learning #neural-network #pytorch #representation-analysis
+
+----
+
+### [dorks_hunter](https://github.com/six2dez/dorks_hunter)
+
+Repository Url: https://github.com/six2dez/dorks_hunter
+
+Repository Owner: [six2dez](https://github.com/six2dez)
+
+Description: Simple Google Dorks search tool
+
+**Stars:** 349 / **Created at:** 2022-08-03 / **Last commit:** 2026-11-19
+
+**Topics:** #bugbounty #dorks #google #hacking #offensive #osint #pentest #recon
+
+----
+
+### [eleven](https://github.com/Zfinix/eleven)
+
+Repository Url: https://github.com/Zfinix/eleven
+
+Repository Owner: [Zfinix](https://github.com/Zfinix)
+
+Description: Agent-first reverse engineering for macOS, Windows and Linux: any ACP agent reads, renames and patches binaries, Android apps and GPU kernels next to you.
+
+**Stars:** 1040 / **Created at:** 2026-10-13 / **Last commit:** 2026-11-28
+
+**Topics:** #acp #ai-agents #android #decompiler #disassembler #ghidra #hopper #macos #rea #reverse-engineering
+
+----
+
+### [email-templates](https://github.com/forwardemail/email-templates)
+
+Repository Url: https://github.com/forwardemail/email-templates
+
+Repository Owner: [forwardemail](https://github.com/forwardemail)
+
+Description: Create, preview (browser/iOS Simulator), and send custom email templates for Node.js.  Made for @forwardemail, @ladjs, @cabinjs, @spamscanner, and @breejs.
+
+**Stars:** 3744 / **Created at:** 2012-06-15 / **Last commit:** 2026-11-21
+
+**Topics:** #css #custom #ejs #email #inline #inline-css #juice #mailchimp #mandrill #node #nodejs #nodemailer #postmark #pug #responsive #sendgrid #template #template-engine #templates #webresource
+
+----
+
+### [emdash](https://github.com/generalaction/emdash)
+
+Repository Url: https://github.com/generalaction/emdash
+
+Repository Owner: [generalaction](https://github.com/generalaction)
+
+Description: Emdash Classic is the open-source desktop app for running coding agents in parallel. Use your favorite agents in isolated Git worktrees, locally or over SSH.
+
+**Stars:** 6315 / **Created at:** 2025-08-28 / **Last commit:** 2026-11-28
+
+**Topics:** #agenticdevelopment #agenticdevelopmentenvironment #ai #claude-code #cli #coding-agents #codingagents #containerization #docker #gitworktrees #jira #linear #llm #openai #opensource #orchestration #parallel-agents #parallelexecution #terminal
 
 ----
 
@@ -635,715 +729,631 @@ Repository Owner: [espressif](https://github.com/espressif)
 
 Description: ESP-Claw, a "Chat Coding" AI agent framework for IoT devices
 
-**Stars:** 2402 / **Created at:** 2026-04-17 / **Last commit:** 2026-11-19
+**Stars:** 2424 / **Created at:** 2026-04-17 / **Last commit:** 2026-11-26
 
 ----
 
-### [esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther)
+### [facebook-graph-search](https://github.com/bardoczi/facebook-graph-search)
 
-Repository Url: https://github.com/SpacehuhnTech/esp8266_deauther
+Repository Url: https://github.com/bardoczi/facebook-graph-search
 
-Repository Owner: [SpacehuhnTech](https://github.com/SpacehuhnTech)
+Repository Owner: [bardoczi](https://github.com/bardoczi)
 
-Description: Affordable WiFi hacking platform for testing and learning
+Description: Discovering Facebook Graph Search - keywords and 
 
-**Stars:** 15111 / **Created at:** 2017-01-07 / **Last commit:** 2026-11-19
-
-**Topics:** #arduino #attack #board #deauth #deauther #esp8266 #hack #hacktoberfest #scanning #wifi
+**Stars:** 20 / **Created at:** 2018-03-22 / **Last commit:** 2026-10-05
 
 ----
 
-### [flipper-SX1262-LoRa](https://github.com/ElectronicCats/flipper-SX1262-LoRa)
+### [flipperzero-template](https://github.com/flipperzero-rs/flipperzero-template)
 
-Repository Url: https://github.com/ElectronicCats/flipper-SX1262-LoRa
+Repository Url: https://github.com/flipperzero-rs/flipperzero-template
 
-Repository Owner: [ElectronicCats](https://github.com/ElectronicCats)
+Repository Owner: [flipperzero-rs](https://github.com/flipperzero-rs)
 
-Description: SX1262 LoRa project to the Flipper Zero
+Description: A template for starting a flipperzero-rs project for the Flipper Zero🐬
 
-**Stars:** 110 / **Created at:** 2024-02-21 / **Last commit:** 2026-11-18
+**Stars:** 112 / **Created at:** 2023-03-05 / **Last commit:** 2026-11-22
 
-**Topics:** #flipper #flipper-plugin #flipperzero #lora #lorawan #subghz #sx1262
-
-----
-
-### [flipperzero-ext-cc1101](https://github.com/quen0n/flipperzero-ext-cc1101)
-
-Repository Url: https://github.com/quen0n/flipperzero-ext-cc1101
-
-Repository Owner: [quen0n](https://github.com/quen0n)
-
-Description: A method for increasing the range of receiving and transmitting a radio signal Flipper Zero
-
-**Stars:** 781 / **Created at:** 2023-02-03 / **Last commit:** 2026-11-17
+**Topics:** #flipperzero #rust-lang #template
 
 ----
 
-### [fman](https://github.com/nore-dev/fman)
+### [folderhost](https://github.com/MertJSX/folderhost)
 
-Repository Url: https://github.com/nore-dev/fman
+Repository Url: https://github.com/MertJSX/folderhost
 
-Repository Owner: [nore-dev](https://github.com/nore-dev)
+Repository Owner: [MertJSX](https://github.com/MertJSX)
 
-Description: TUI File Manager
+Description: Your own private cloud in one executable. Share files, collaborate on code, and manage users without complex setup.
 
-**Stars:** 339 / **Created at:** 2022-09-13 / **Last commit:** 2026-11-10
+**Stars:** 369 / **Created at:** 2025-08-09 / **Last commit:** 2026-11-24
 
-**Topics:** #bubbletea #console #file #filemanager #go #golang #hacktoberfest #terminal #tui
-
-----
-
-### [fucking-awesome-incident-response](https://github.com/Correia-jpv/fucking-awesome-incident-response)
-
-Repository Url: https://github.com/Correia-jpv/fucking-awesome-incident-response
-
-Repository Owner: [Correia-jpv](https://github.com/Correia-jpv)
-
-Description: A curated list of tools for incident response. With repository stars⭐ and forks🍴
-
-**Stars:** 273 / **Created at:** 2022-08-04 / **Last commit:** 2026-11-12
-
-**Topics:** #awesome #awesome-list #dfir #dfir-automation #digital-forensics #digitalforensics #incident #incident-management #incident-reports #incident-response #incident-response-tooling #incidents #list #security
+**Topics:** #cloud #collaborative-editing #file-manager #go #linux #open-source #portable #react #self-hosted #windows
 
 ----
 
-### [geary](https://github.com/GNOME/geary)
+### [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats)
 
-Repository Url: https://github.com/GNOME/geary
+Repository Url: https://github.com/DenverCoder1/github-readme-streak-stats
 
-Repository Owner: [GNOME](https://github.com/GNOME)
+Repository Owner: [DenverCoder1](https://github.com/DenverCoder1)
 
-Description: Read-only mirror of https://gitlab.gnome.org/GNOME/geary
+Description: 🔥 Stay motivated and show off your contribution streak! 🌟 Display your total contributions, current streak, and longest streak on your GitHub profile README
 
-**Stars:** 398 / **Created at:** 2013-11-18 / **Last commit:** 2026-11-11
+**Stars:** 7217 / **Created at:** 2020-10-25 / **Last commit:** 2026-11-28
 
-----
-
-### [gip](https://github.com/SeifElsallamy/gip)
-
-Repository Url: https://github.com/SeifElsallamy/gip
-
-Repository Owner: [SeifElsallamy](https://github.com/SeifElsallamy)
-
-Description: Google IP Search Engine
-
-**Stars:** 162 / **Created at:** 2022-04-29 / **Last commit:** 2026-11-02
+**Topics:** #dynamic #github #github-profile #github-readme-stats #hacktoberfest #php #profile #profile-readme #readme #readme-stats #stats #streak
 
 ----
 
-### [going_places](https://github.com/Beadyhx/going_places)
+### [gixposed](https://github.com/whxitte/gixposed)
 
-Repository Url: https://github.com/Beadyhx/going_places
+Repository Url: https://github.com/whxitte/gixposed
 
-Repository Owner: [Beadyhx](https://github.com/Beadyhx)
+Repository Owner: [whxitte](https://github.com/whxitte)
 
-Description: The script uses an Google maps API to download photos of places in the area specified by coordinates and search radius
+Description: Gixposed is a powerful command-line tool designed to search the commit history of Git repositories for sensitive information, such as API keys and access tokens. Its purpose is to help developers and security professionals quickly identify and remediate exposed sensitive informations in their codebases.
 
-**Stars:** 20 / **Created at:** 2023-10-08 / **Last commit:** 2026-06-29
+**Stars:** 39 / **Created at:** 2024-10-22 / **Last commit:** 2026-10-29
 
-----
-
-### [hackingtool](https://github.com/Z4nzu/hackingtool)
-
-Repository Url: https://github.com/Z4nzu/hackingtool
-
-Repository Owner: [Z4nzu](https://github.com/Z4nzu)
-
-Description: ALL IN ONE Hacking Tool For Hackers
-
-**Stars:** 82032 / **Created at:** 2020-04-11 / **Last commit:** 2026-11-19
-
-**Topics:** #ai-all-in-one-hackingtool #ai-hacking #ai-security-tool #ai-security-tools #allinonehackingtool #besthackingtool #ctf-tools #ddos-attack-tool #hacker #hacking #linux #password-attack #steganography #web-attack #wireless-attack #xss-attacks #xss-detection
+**Topics:** #api-key #automation #code-analysis #credentials #cybersecurity #cybersecurity-tools #devsecops #exposure #git #gitxposed-tool #gixposed #gixposed-github #opensource #scanning #search #secret-management #secrets #security #vulnerability-detection
 
 ----
 
-### [hermes-webui](https://github.com/nesquena/hermes-webui)
+### [h8mail](https://github.com/khast3x/h8mail)
 
-Repository Url: https://github.com/nesquena/hermes-webui
+Repository Url: https://github.com/khast3x/h8mail
 
-Repository Owner: [nesquena](https://github.com/nesquena)
+Repository Owner: [khast3x](https://github.com/khast3x)
 
-Description: Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
+Description: Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email
 
-**Stars:** 19580 / **Created at:** 2026-03-30 / **Last commit:** 2026-11-19
+**Stars:** 5396 / **Created at:** 2018-06-15 / **Last commit:** 2026-11-28
 
-**Topics:** #agent #ai-agents #hermes #hermes-agent #nous-research
-
-----
-
-### [httptap](https://github.com/ozeranskii/httptap)
-
-Repository Url: https://github.com/ozeranskii/httptap
-
-Repository Owner: [ozeranskii](https://github.com/ozeranskii)
-
-Description: Rich-powered CLI that breaks each HTTP request into DNS, connect, TLS, wait, and transfer phases with waterfall timelines, compact summaries, or metrics-only output.
-
-**Stars:** 853 / **Created at:** 2025-10-22 / **Last commit:** 2026-11-16
-
-**Topics:** #cli #diagnostics #http #http2 #monitoring #networking #performance #profiling #rich #tls #visualization
+**Topics:** #breach #breach-compilation #email #hacking #haveibeenpwned #hibp #kali #leak #osint #password #recon #theharvester
 
 ----
 
-### [httrack](https://github.com/xroche/httrack)
+### [hackerone-reports](https://github.com/reddelexc/hackerone-reports)
 
-Repository Url: https://github.com/xroche/httrack
+Repository Url: https://github.com/reddelexc/hackerone-reports
 
-Repository Owner: [xroche](https://github.com/xroche)
+Repository Owner: [reddelexc](https://github.com/reddelexc)
 
-Description: HTTrack Website Copier, copy websites to your computer (Official repository)
+Description: Top disclosed reports from HackerOne
 
-**Stars:** 4843 / **Created at:** 2015-03-14 / **Last commit:** 2026-11-18
+**Stars:** 6779 / **Created at:** 2019-04-19 / **Last commit:** 2026-11-28
 
-----
-
-### [hysteria](https://github.com/HyNetworks/hysteria)
-
-Repository Url: https://github.com/HyNetworks/hysteria
-
-Repository Owner: [HyNetworks](https://github.com/HyNetworks)
-
-Description: Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software
-
-**Stars:** 22960 / **Created at:** 2020-04-21 / **Last commit:** 2026-11-19
-
-**Topics:** #censorship-circumvention #golang #http-proxy #hysteria #proxy #quic #relay #reliable-udp #socks5 #tun #vpn
+**Topics:** #bugbounty #csrf #hackerone #idor #rce #reports #security #sql-injection #ssrf #writeups #xss #xxe
 
 ----
 
-### [kimi](https://github.com/alechilczenko/kimi)
+### [headroom](https://github.com/headroomlabs-ai/headroom)
 
-Repository Url: https://github.com/alechilczenko/kimi
+Repository Url: https://github.com/headroomlabs-ai/headroom
 
-Repository Owner: [alechilczenko](https://github.com/alechilczenko)
+Repository Owner: [headroomlabs-ai](https://github.com/headroomlabs-ai)
 
-Description: Attack Surface Discovery tool built on a microservice approach, utilizing multi-threading for fast, internet-scale asset indexing
+Description: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
 
-**Stars:** 263 / **Created at:** 2021-09-30 / **Last commit:** 2026-11-02
+**Stars:** 81039 / **Created at:** 2026-01-07 / **Last commit:** 2026-11-28
 
-**Topics:** #banner-grabbing #censys #command-line-tool #internet-of-things #iot #pentesting #port-scanner #port-scanning #python3 #scraping #search-engine #security #security-tools #shodan #zoomeye
-
-----
-
-### [maigret](https://github.com/soxoj/maigret)
-
-Repository Url: https://github.com/soxoj/maigret
-
-Repository Owner: [soxoj](https://github.com/soxoj)
-
-Description: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
-
-**Stars:** 41038 / **Created at:** 2020-06-27 / **Last commit:** 2026-11-19
-
-**Topics:** #cli #cybersecurity #identification #information-gathering #infosec #investigation #open-source #osint #osint-framework #osint-python #pentesting #python #python3 #reconnaissance #redteam #scraping #sherlock #social-network #socmint #username
+**Topics:** #agent #ai #anthropic #claude-code #compression #context-engineering #context-window #cursor #fastapi #langchain #llm #mcp #openai #prompt-engineering #proxy #python #rag #token-optimization #tokens #typescript
 
 ----
 
-### [mail-listener2](https://github.com/chirag04/mail-listener2)
+### [instagram-private-graph](https://github.com/0x6rss/instagram-private-graph)
 
-Repository Url: https://github.com/chirag04/mail-listener2
+Repository Url: https://github.com/0x6rss/instagram-private-graph
 
-Repository Owner: [chirag04](https://github.com/chirag04)
+Repository Owner: [0x6rss](https://github.com/0x6rss)
 
-Description: Mail listener library for node.js. Get notification when new email arrived.
+Description: Analyze the followers and following accounts that a private (hidden) Instagram account interacts with.
 
-**Stars:** 250 / **Created at:** 2013-10-04 / **Last commit:** 2026-09-29
+**Stars:** 475 / **Created at:** 2026-09-03 / **Last commit:** 2026-11-27
 
-----
-
-### [mail2telegram](https://github.com/tbxark/mail2telegram)
-
-Repository Url: https://github.com/tbxark/mail2telegram
-
-Repository Owner: [tbxark](https://github.com/tbxark)
-
-Description: Receive email in Telegram: instant push notifications plus a Mini App inbox.
-
-**Stars:** 910 / **Created at:** 2023-10-13 / **Last commit:** 2026-11-17
-
-**Topics:** #cloudflare #cloudflare-email-routing #cloudflare-mail #cloudflare-workers #email #mail-bot #serverless #telegram-bot #telegram-mini-apps #telegram-web-apps
+**Topics:** #osint #osint-python #osint-tool
 
 ----
 
-### [mattermost](https://github.com/mattermost/mattermost)
+### [ladder](https://github.com/everywall/ladder)
 
-Repository Url: https://github.com/mattermost/mattermost
+Repository Url: https://github.com/everywall/ladder
 
-Repository Owner: [mattermost](https://github.com/mattermost)
+Repository Owner: [everywall](https://github.com/everywall)
 
-Description: Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..
+Description: Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML
 
-**Stars:** 39675 / **Created at:** 2015-06-15 / **Last commit:** 2026-11-19
+**Stars:** 9461 / **Created at:** 2023-11-01 / **Last commit:** 2026-11-28
 
-**Topics:** #collaboration #golang #hacktoberfest #mattermost #monorepo #react #react-native
-
-----
-
-### [memory-leak-detector](https://github.com/bytedance/memory-leak-detector)
-
-Repository Url: https://github.com/bytedance/memory-leak-detector
-
-Repository Owner: [bytedance](https://github.com/bytedance)
-
-Description: No project description
-
-**Stars:** 1197 / **Created at:** 2021-04-14 / **Last commit:** 2026-11-18
+**Topics:** #bypass #cors #cors-proxy #paywall #paywall-blocker #paywall-bypasser
 
 ----
 
-### [meteroid](https://github.com/meteroid-oss/meteroid)
+### [logto](https://github.com/logto-io/logto)
 
-Repository Url: https://github.com/meteroid-oss/meteroid
+Repository Url: https://github.com/logto-io/logto
 
-Repository Owner: [meteroid-oss](https://github.com/meteroid-oss)
+Repository Owner: [logto-io](https://github.com/logto-io)
 
-Description: Open-source Pricing and Billing Infrastructure 🚀 Subscription management, Invoicing, Pricing, Usage-based billing, Cost limiting, Grandfathering, Experiments, Revenue analytics & Actionable insights 
+Description: 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC.
 
-**Stars:** 1369 / **Created at:** 2023-07-13 / **Last commit:** 2026-11-19
+**Stars:** 15001 / **Created at:** 2021-06-19 / **Last commit:** 2026-11-28
 
-**Topics:** #analytics #api #billing #clickhouse #invoicing #metering #modern-data-stack #payments #plg #pricing #revenue #rust #saas #self-hosted #stripe #subscriptions #typescript #usage-based-billing
-
-----
-
-### [nethopper](https://github.com/net2share/nethopper)
-
-Repository Url: https://github.com/net2share/nethopper
-
-Repository Owner: [net2share](https://github.com/net2share)
-
-Description: Share internet access from a free network to a restricted one using Xray-core reverse proxy and SOCKS5.
-
-**Stars:** 41 / **Created at:** 2026-01-16 / **Last commit:** 2026-10-08
+**Topics:** #authentication #authorization #email #identity #jwt #login #logto #mfa #oauth2 #openid-connect #password #passwordless #rbac #saml #signup #sms #social-login #sso #totp #typescript
 
 ----
 
-### [oh-my-pi](https://github.com/can1357/oh-my-pi)
+### [matano](https://github.com/matanolabs/matano)
 
-Repository Url: https://github.com/can1357/oh-my-pi
+Repository Url: https://github.com/matanolabs/matano
 
-Repository Owner: [can1357](https://github.com/can1357)
+Repository Owner: [matanolabs](https://github.com/matanolabs)
 
-Description: ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+Description: Open source security data lake for threat hunting, detection & response, and cybersecurity analytics at petabyte scale on AWS
 
-**Stars:** 39477 / **Created at:** 2025-12-31 / **Last commit:** 2026-11-19
+**Stars:** 1708 / **Created at:** 2022-07-03 / **Last commit:** 2026-11-19
 
-**Topics:** #ai-agent #ai-coding-agent #anthropic #bun #claude #cli #coding-assistant #llm #mcp #multi-provider #openai #rust #terminal #tui #typescript
-
-----
-
-### [opensquat](https://github.com/atenreiro/opensquat)
-
-Repository Url: https://github.com/atenreiro/opensquat
-
-Repository Owner: [atenreiro](https://github.com/atenreiro)
-
-Description: openSquat is an open-source tool that detects look-alike domains impersonating your brand, by scanning newly registered domains daily.
-
-**Stars:** 993 / **Created at:** 2020-05-04 / **Last commit:** 2026-11-18
-
-**Topics:** #blue-team #cybersecurity #cybersquatting #domain-name #domain-squatting #homograph-attack #infosec #malware #osint #phishing #phishing-detection #phishing-domains #python #scanner #security-tools #threat-hunting #threat-intelligence #typosquatting
+**Topics:** #alerting #apache-iceberg #aws #aws-security #big-data #cloud #cloud-native #cloud-security #cybersecurity #detection-engineering #dfir #log-analytics #log-management #rust #secops #security #security-tools #serverless #siem #threat-hunting
 
 ----
 
-### [otel-gui](https://github.com/metafab/otel-gui)
+### [medusa](https://github.com/jmk-foofus/medusa)
 
-Repository Url: https://github.com/metafab/otel-gui
+Repository Url: https://github.com/jmk-foofus/medusa
 
-Repository Owner: [metafab](https://github.com/metafab)
+Repository Owner: [jmk-foofus](https://github.com/jmk-foofus)
 
-Description: A lightweight, local OpenTelemetry trace, logs and metrics viewer
+Description: Medusa is a speedy, parallel, and modular, login brute-forcer. 
 
-**Stars:** 200 / **Created at:** 2026-02-25 / **Last commit:** 2026-11-17
-
-**Topics:** #logs #metrics #observability #opentelemetry #otlp #traces #viewer
+**Stars:** 906 / **Created at:** 2015-05-28 / **Last commit:** 2026-11-20
 
 ----
 
-### [pandas-datareader](https://github.com/pydata/pandas-datareader)
+### [megacut](https://github.com/stryker-project/megacut)
 
-Repository Url: https://github.com/pydata/pandas-datareader
+Repository Url: https://github.com/stryker-project/megacut
 
-Repository Owner: [pydata](https://github.com/pydata)
+Repository Owner: [stryker-project](https://github.com/stryker-project)
 
-Description: Extract data from a wide range of Internet sources into a pandas DataFrame.
+Description: Magic tool for managing internet connection in local network by @zalexdev
 
-**Stars:** 3284 / **Created at:** 2015-01-15 / **Last commit:** 2026-11-18
-
-**Topics:** #data #data-analysis #dataset #econdb #economic-data #fama-french #finance #financial-data #fred #html #pandas #pydata #python #stock-data
+**Stars:** 56 / **Created at:** 2022-01-08 / **Last commit:** 2026-11-25
 
 ----
 
-### [pdfplumber](https://github.com/jsvine/pdfplumber)
+### [multi-modal-starter-kit](https://github.com/tigrisdata-community/multi-modal-starter-kit)
 
-Repository Url: https://github.com/jsvine/pdfplumber
+Repository Url: https://github.com/tigrisdata-community/multi-modal-starter-kit
 
-Repository Owner: [jsvine](https://github.com/jsvine)
+Repository Owner: [tigrisdata-community](https://github.com/tigrisdata-community)
 
-Description: Plumb a PDF for detailed information about each char, rectangle, line, et cetera — and easily extract text and tables.
+Description: Multi-modal starter kit for AI video understanding and narration. Works with Ollama (Llava, bakllava), GPT-4v 
 
-**Stars:** 10917 / **Created at:** 2015-08-24 / **Last commit:** 2026-11-19
-
-**Topics:** #pdf #pdf-parsing #table-extraction
+**Stars:** 144 / **Created at:** 2024-02-22 / **Last commit:** 2026-11-25
 
 ----
 
-### [pollinations](https://github.com/pollinations/pollinations)
+### [nuclei](https://github.com/projectdiscovery/nuclei)
 
-Repository Url: https://github.com/pollinations/pollinations
+Repository Url: https://github.com/projectdiscovery/nuclei
 
-Repository Owner: [pollinations](https://github.com/pollinations)
+Repository Owner: [projectdiscovery](https://github.com/projectdiscovery)
 
-Description: Your Friendly Open-Source Gen-AI Platform
+Description: Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.
 
-**Stars:** 5317 / **Created at:** 2021-04-15 / **Last commit:** 2026-11-19
+**Stars:** 33391 / **Created at:** 2020-04-03 / **Last commit:** 2026-11-28
 
-**Topics:** #colaboratory #colaboratory-notebook #diffusion #gan #generative #gsoc #hacktoberfest-accepted #hacktoberfest2025 #javascript #machinelearning #nodejs #python #typescript
-
-----
-
-### [portia](https://github.com/scrapinghub/portia)
-
-Repository Url: https://github.com/scrapinghub/portia
-
-Repository Owner: [scrapinghub](https://github.com/scrapinghub)
-
-Description: Visual scraping for Scrapy
-
-**Stars:** 9497 / **Created at:** 2014-03-21 / **Last commit:** 2026-11-19
+**Topics:** #attack-surface #cve-scanner #dast #hacktoberfest #nuclei-engine #security #security-scanner #subdomain-takeover #vulnerability-assessment #vulnerability-detection #vulnerability-scanner
 
 ----
 
-### [prom2grafana](https://github.com/mr-karan/prom2grafana)
+### [nuclei-backupfile-finder](https://github.com/valaDevs/nuclei-backupfile-finder)
 
-Repository Url: https://github.com/mr-karan/prom2grafana
+Repository Url: https://github.com/valaDevs/nuclei-backupfile-finder
 
-Repository Owner: [mr-karan](https://github.com/mr-karan)
+Repository Owner: [valaDevs](https://github.com/valaDevs)
 
-Description: Convert Prometheus metrics to Grafana dashboards and alert rules using AI
+Description: this nuclei template finds back up files
 
-**Stars:** 78 / **Created at:** 2025-08-04 / **Last commit:** 2026-11-19
-
-**Topics:** #alerts #devops #grafana #metrics #monitoring #observability #prometheus
+**Stars:** 25 / **Created at:** 2023-08-28 / **Last commit:** 2026-11-05
 
 ----
 
-### [protoview](https://github.com/antirez/protoview)
+### [ocp](https://github.com/dtzp555-max/ocp)
 
-Repository Url: https://github.com/antirez/protoview
+Repository Url: https://github.com/dtzp555-max/ocp
 
-Repository Owner: [antirez](https://github.com/antirez)
+Repository Owner: [dtzp555-max](https://github.com/dtzp555-max)
 
-Description: Flipper Zero app to display known and unknown signals
+Description: Turn your Claude Pro/Max subscription into an OpenAI-compatible API for your IDEs and devices — LAN auth, per-key quotas, response cache, disciplined cli.js alignment. $0 extra cost.
 
-**Stars:** 603 / **Created at:** 2022-12-30 / **Last commit:** 2026-11-17
+**Stars:** 145 / **Created at:** 2026-03-16 / **Last commit:** 2026-11-24
 
-----
-
-### [pydns](https://github.com/Douile/pydns)
-
-Repository Url: https://github.com/Douile/pydns
-
-Repository Owner: [Douile](https://github.com/Douile)
-
-Description: A fully python dns server
-
-**Stars:** 9 / **Created at:** 2018-12-02 / **Last commit:** 2025-12-09
-
-**Topics:** #dns #dns-server #dns-spoof #dns-spoofing #dns-udp #python #python3
+**Topics:** #ai #ai-agent #ai-agents #ai-tools #aider #anthropic #claude #claude-code #claude-pro #cline #cost-saving #developer-tools #lan-sharing #llm #model-provider #openai-api #openai-compatible #openclaw #proxy
 
 ----
 
-### [qurp](https://github.com/1xPwn/qurp)
+### [omniscient](https://github.com/omniscientjs/omniscient)
 
-Repository Url: https://github.com/1xPwn/qurp
+Repository Url: https://github.com/omniscientjs/omniscient
 
-Repository Owner: [1xPwn](https://github.com/1xPwn)
+Repository Owner: [omniscientjs](https://github.com/omniscientjs)
 
-Description: A lightweight Linux desktop extension for managing V2Ray proxy connections with ease.
+Description: A library providing an abstraction for React components that allows for fast top-down rendering embracing immutable data for js
 
-**Stars:** 23 / **Created at:** 2026-10-11 / **Last commit:** 2026-10-25
-
-**Topics:** #extension #gnome #gnome-shell #gnome-shell-extension #linux #linux-extension
+**Stars:** 1218 / **Created at:** 2014-10-09 / **Last commit:** 2026-11-19
 
 ----
 
-### [ramme](https://github.com/terkelg/ramme)
+### [openobserve](https://github.com/openobserve/openobserve)
 
-Repository Url: https://github.com/terkelg/ramme
+Repository Url: https://github.com/openobserve/openobserve
 
-Repository Owner: [terkelg](https://github.com/terkelg)
+Repository Owner: [openobserve](https://github.com/openobserve)
 
-Description: Unofficial Instagram Desktop App.
+Description: Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.
 
-**Stars:** 3299 / **Created at:** 2016-08-21 / **Last commit:** 2026-11-15
+**Stars:** 23202 / **Created at:** 2023-02-02 / **Last commit:** 2026-11-28
 
-**Topics:** #electron #instagram #linux #macos #ramme #social-network #windows
-
-----
-
-### [rdio-scanner](https://github.com/chuot/rdio-scanner)
-
-Repository Url: https://github.com/chuot/rdio-scanner
-
-Repository Owner: [chuot](https://github.com/chuot)
-
-Description: Rdio Scanner is an open source software that ingest and distribute audio files generated by various software-defined radio recorders. Its interface tries to reproduce the user experience of a real police scanner, while adding its own touch.
-
-**Stars:** 667 / **Created at:** 2019-06-12 / **Last commit:** 2026-11-18
-
-**Topics:** #firefighter #police #radio #scanner #sdr
+**Topics:** #analytics #apm #datadog #elasticsearch #grafana #jaeger #kibana #log-analytics #log-management #log-search #logs #metrics #monitoring #observability #openobserve #opentelemetry #prometheus #rust-lang #splunk #traces
 
 ----
 
-### [scanlab](https://github.com/pantyusha/scanlab)
+### [opik](https://github.com/comet-ml/opik)
 
-Repository Url: https://github.com/pantyusha/scanlab
+Repository Url: https://github.com/comet-ml/opik
 
-Repository Owner: [pantyusha](https://github.com/pantyusha)
+Repository Owner: [comet-ml](https://github.com/comet-ml)
 
-Description: Build a search engine from nmap XML files
+Description: Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.
 
-**Stars:** 3 / **Created at:** 2017-03-28 / **Last commit:** 2022-08-30
+**Stars:** 23523 / **Created at:** 2023-05-10 / **Last commit:** 2026-11-28
 
-----
-
-### [security-suite](https://github.com/TheSecuredAnalyst/security-suite)
-
-Repository Url: https://github.com/TheSecuredAnalyst/security-suite
-
-Repository Owner: [TheSecuredAnalyst](https://github.com/TheSecuredAnalyst)
-
-Description: Open-source security suite for OSINT, web scanning, API testing, SIEM integration, and AI-powered analysis
-
-**Stars:** 135 / **Created at:** 2026-02-16 / **Last commit:** 2026-11-18
-
-**Topics:** #ai #api-security #cybersecurity #osint #pentesting #security #security-tools #siem #vulnerability #web-security
+**Topics:** #evaluation #langchain #llama-index #llm #llm-evaluation #llm-observability #llmops #open-source #openai #playground #prompt-engineering
 
 ----
 
-### [seeker](https://github.com/thewhiteh4t/seeker)
+### [osinteye](https://github.com/ritchiemwewa/osinteye)
 
-Repository Url: https://github.com/thewhiteh4t/seeker
+Repository Url: https://github.com/ritchiemwewa/osinteye
 
-Repository Owner: [thewhiteh4t](https://github.com/thewhiteh4t)
+Repository Owner: [ritchiemwewa](https://github.com/ritchiemwewa)
 
-Description: Accurately Locate Smartphones using Social Engineering 
+Description: Username enumeration & reconnaisance suite
 
-**Stars:** 10320 / **Created at:** 2018-07-15 / **Last commit:** 2026-11-19
+**Stars:** 178 / **Created at:** 2021-11-23 / **Last commit:** 2026-11-19
 
-**Topics:** #accuracy #altitude #geolocation #latitude #longitude #reconnaissance #system-information
-
-----
-
-### [stealth-browser-mcp](https://github.com/0xSojalSec/stealth-browser-mcp)
-
-Repository Url: https://github.com/0xSojalSec/stealth-browser-mcp
-
-Repository Owner: [0xSojalSec](https://github.com/0xSojalSec)
-
-Description: The only browser automation that bypasses anti-bot systems. AI writes network hooks, clones UIs pixel-perfect via simple chat.
-
-**Stars:** 240 / **Created at:** 2025-12-27 / **Last commit:** 2026-11-07
+**Topics:** #about-me #about-me-website #aboutme #dockerhub #github #instagram #osint #osint-tool #pypi #python #recon #reconnaissance #testpypi #username-checker #username-enumeration
 
 ----
 
-### [subcat](https://github.com/duty1g/subcat)
+### [pipet](https://github.com/bjesus/pipet)
 
-Repository Url: https://github.com/duty1g/subcat
+Repository Url: https://github.com/bjesus/pipet
 
-Repository Owner: [duty1g](https://github.com/duty1g)
+Repository Owner: [bjesus](https://github.com/bjesus)
 
-Description: Lightning-fast subdomain discovery tool for security professionals and bug bounty hunters.
+Description: Swiss-army tool for scraping and extracting data from online assets, made for hackers 
 
-**Stars:** 492 / **Created at:** 2022-04-19 / **Last commit:** 2026-11-17
+**Stars:** 4780 / **Created at:** 2024-08-31 / **Last commit:** 2026-11-28
 
-----
-
-### [supercookie](https://github.com/jonasstrehle/supercookie)
-
-Repository Url: https://github.com/jonasstrehle/supercookie
-
-Repository Owner: [jonasstrehle](https://github.com/jonasstrehle)
-
-Description: ⚠️ Browser fingerprinting via favicon!
-
-**Stars:** 7390 / **Created at:** 2021-01-25 / **Last commit:** 2026-11-19
-
-**Topics:** #browser #browser-fingerprint #browser-fingerprinting #chrome #cookie #edge #express #favicon #fingerprint #firefox #html #identification #javascript #nodejs #privacy #safari #security #supercookie #tracking #typescript
+**Topics:** #css #curl #gjson #json #playwright #scraper #scraping
 
 ----
 
-### [superpowers](https://github.com/obra/superpowers)
+### [pywhatcms](https://github.com/GONZOsint/pywhatcms)
 
-Repository Url: https://github.com/obra/superpowers
+Repository Url: https://github.com/GONZOsint/pywhatcms
 
-Repository Owner: [obra](https://github.com/obra)
+Repository Owner: [GONZOsint](https://github.com/GONZOsint)
 
-Description: An agentic skills framework & software development methodology that works.
+Description: Unofficial WhatCMS API package
 
-**Stars:** 321940 / **Created at:** 2025-10-09 / **Last commit:** 2026-11-19
+**Stars:** 40 / **Created at:** 2019-04-16 / **Last commit:** 2025-12-23
 
-**Topics:** #ai #brainstorming #coding #obra #sdlc #skills #subagent-driven-development #superpowers
-
-----
-
-### [systemd-pilot](https://github.com/mfat/systemd-pilot)
-
-Repository Url: https://github.com/mfat/systemd-pilot
-
-Repository Owner: [mfat](https://github.com/mfat)
-
-Description: Desktop application for managing systemd services
-
-**Stars:** 271 / **Created at:** 2024-12-17 / **Last commit:** 2026-11-14
+**Topics:** #cms #cyber-threat-intelligence #osint #scanner
 
 ----
 
-### [telegram-mcp](https://github.com/chigwell/telegram-mcp)
+### [quick_LI](https://github.com/andrebradshaw/quick_LI)
 
-Repository Url: https://github.com/chigwell/telegram-mcp
+Repository Url: https://github.com/andrebradshaw/quick_LI
 
-Repository Owner: [chigwell](https://github.com/chigwell)
+Repository Owner: [andrebradshaw](https://github.com/andrebradshaw)
 
-Description: Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.
+Description: custom LinkedIn Search
 
-**Stars:** 2061 / **Created at:** 2025-03-20 / **Last commit:** 2026-11-19
-
-**Topics:** #admin #api #chat-management #contacts #groups #mcp #media #messaging #search #telegram #telegram-api #telegram-client #telethon
+**Stars:** 11 / **Created at:** 2018-06-04 / **Last commit:** 2024-08-12
 
 ----
 
-### [terax-ai](https://github.com/crynta/terax-ai)
+### [raymond](https://github.com/m3z0diac/raymond)
 
-Repository Url: https://github.com/crynta/terax-ai
+Repository Url: https://github.com/m3z0diac/raymond
 
-Repository Owner: [crynta](https://github.com/crynta)
+Repository Owner: [m3z0diac](https://github.com/m3z0diac)
 
-Description: Lightweight (7MB) terminal-first AI-native development environment
+Description: Rayomd is a gathering information Framework for pentesters and bug bounty hunters
 
-**Stars:** 9483 / **Created at:** 2026-04-21 / **Last commit:** 2026-11-19
+**Stars:** 30 / **Created at:** 2021-09-14 / **Last commit:** 2026-11-27
 
-**Topics:** #agents #ai #code-editor #libghostty #linux #macos #reactjs #rust #tauri #terminal #webgpu #windows
-
-----
-
-### [text-extract-api](https://github.com/CatchTheTornado/text-extract-api)
-
-Repository Url: https://github.com/CatchTheTornado/text-extract-api
-
-Repository Owner: [CatchTheTornado](https://github.com/CatchTheTornado)
-
-Description: Document (PDF, Word, PPTX ...) extraction and parse API using state of the art modern OCRs + Ollama supported models. Anonymize documents. Remove PII. Convert any document or picture to structured JSON or Markdown
-
-**Stars:** 3197 / **Created at:** 2024-10-23 / **Last commit:** 2026-11-18
-
-**Topics:** #anonymization #api #extract #json #llm #ocr #ocr-python #pdf #pii
+**Topics:** #activereconnaissance #information-gathering #pentesting-tools
 
 ----
 
-### [token-limit](https://github.com/azat-io/token-limit)
+### [rembg](https://github.com/danielgatis/rembg)
 
-Repository Url: https://github.com/azat-io/token-limit
+Repository Url: https://github.com/danielgatis/rembg
 
-Repository Owner: [azat-io](https://github.com/azat-io)
+Repository Owner: [danielgatis](https://github.com/danielgatis)
 
-Description: 🛰 Monitor how many tokens your code and configs consume in AI tools. Set budgets and get alerts when limits are hit
+Description: Rembg is a tool to remove images background
 
-**Stars:** 65 / **Created at:** 2025-07-01 / **Last commit:** 2026-09-08
+**Stars:** 25725 / **Created at:** 2020-08-10 / **Last commit:** 2026-11-28
 
-**Topics:** #ai #chatgpt #claude #context #tokens
-
-----
-
-### [toutatis](https://github.com/megadose/toutatis)
-
-Repository Url: https://github.com/megadose/toutatis
-
-Repository Owner: [megadose](https://github.com/megadose)
-
-Description: Toutatis is a tool that allows you to extract information from instagrams accounts such as e-mails, phone numbers and more
-
-**Stars:** 4460 / **Created at:** 2020-02-03 / **Last commit:** 2026-11-19
-
-**Topics:** #information-gathering #instagram #instagram-scraper #open-source-intelligence #osint #osint-tools #python
+**Topics:** #background-removal #image-processing #python
 
 ----
 
-### [ultimate-hardware-hacking-gear-guide-](https://github.com/jcldf/ultimate-hardware-hacking-gear-guide-)
+### [selenium](https://github.com/SeleniumHQ/selenium)
 
-Repository Url: https://github.com/jcldf/ultimate-hardware-hacking-gear-guide-
+Repository Url: https://github.com/SeleniumHQ/selenium
 
-Repository Owner: [jcldf](https://github.com/jcldf)
+Repository Owner: [SeleniumHQ](https://github.com/SeleniumHQ)
 
-Description: Unlock Exclusive Insights! 🚀📖 Download My FREE E-Zine Now ➡️  Over 170 Pages of Essential Content! Elevate your hardware hacking game with insider tips and the latest trends. Don’t miss out—grab your copy today and transform your projects!
+Description: A browser automation framework and ecosystem.
 
-**Stars:** 251 / **Created at:** 2024-07-09 / **Last commit:** 2026-11-19
+**Stars:** 34615 / **Created at:** 2013-01-14 / **Last commit:** 2026-11-28
 
-**Topics:** #arduino #flipperzero #gear #hacking #hardware #hardwarehacking
-
-----
-
-### [uptime-kuma](https://github.com/louislam/uptime-kuma)
-
-Repository Url: https://github.com/louislam/uptime-kuma
-
-Repository Owner: [louislam](https://github.com/louislam)
-
-Description: A fancy self-hosted monitoring tool
-
-**Stars:** 94651 / **Created at:** 2021-07-03 / **Last commit:** 2026-11-19
-
-**Topics:** #docker #monitor #monitoring #responsive #self-hosted #selfhosted #single-page-app #socket-io #uptime #uptime-monitoring #webapp #websocket
+**Topics:** #dotnet #java #javascript #python #ruby #rust #selenium #webdriver
 
 ----
 
-### [watchtower](https://github.com/lajosdeme/watchtower)
+### [speedtest-tracker](https://github.com/alexjustesen/speedtest-tracker)
 
-Repository Url: https://github.com/lajosdeme/watchtower
+Repository Url: https://github.com/alexjustesen/speedtest-tracker
 
-Repository Owner: [lajosdeme](https://github.com/lajosdeme)
+Repository Owner: [alexjustesen](https://github.com/alexjustesen)
 
-Description: A clean, minimal, terminal-based global intelligence dashboard.
+Description: Speedtest Tracker is a self-hosted application that monitors the performance and uptime of your internet connection.
 
-**Stars:** 339 / **Created at:** 2026-02-25 / **Last commit:** 2026-11-14
+**Stars:** 6110 / **Created at:** 2022-09-11 / **Last commit:** 2026-11-27
 
-----
-
-### [whisper-telegram](https://github.com/salatcs/whisper-telegram)
-
-Repository Url: https://github.com/salatcs/whisper-telegram
-
-Repository Owner: [salatcs](https://github.com/salatcs)
-
-Description: Telegram bot for inline whisper to current user
-
-**Stars:** 12 / **Created at:** 2025-12-07 / **Last commit:** 2026-09-24
+**Topics:** #dashboard #docker #hacktoberfest #laravel #speedtest #speedtest-cli #tracker #tracking
 
 ----
 
-### [wikit](https://github.com/KorySchneider/wikit)
+### [spotify_profile_monitor](https://github.com/misiektoja/spotify_profile_monitor)
 
-Repository Url: https://github.com/KorySchneider/wikit
+Repository Url: https://github.com/misiektoja/spotify_profile_monitor
 
-Repository Owner: [KorySchneider](https://github.com/KorySchneider)
+Repository Owner: [misiektoja](https://github.com/misiektoja)
 
-Description: Wikipedia summaries from the command line
+Description: Track Spotify profile, follower and playlist changes in real time
 
-**Stars:** 291 / **Created at:** 2017-08-12 / **Last commit:** 2026-11-17
+**Stars:** 61 / **Created at:** 2024-05-10 / **Last commit:** 2026-11-03
 
-**Topics:** #cli #wiki #wikipedia #wikit
+**Topics:** #cli #discord-webhook #email-notifications #followers #liked-songs #monitoring #music #notifications #ntfy #osint #python #real-time #spotify #spotify-api #spotify-playlists #spotify-profile #spotify-profile-monitor #tracker
 
 ----
 
-### [writeups](https://github.com/solar-wine/writeups)
+### [subfinder](https://github.com/projectdiscovery/subfinder)
 
-Repository Url: https://github.com/solar-wine/writeups
+Repository Url: https://github.com/projectdiscovery/subfinder
 
-Repository Owner: [solar-wine](https://github.com/solar-wine)
+Repository Owner: [projectdiscovery](https://github.com/projectdiscovery)
 
-Description: Hack-A-Sat Qualifiers Writeups
+Description: Fast passive subdomain enumeration tool.
 
-**Stars:** 260 / **Created at:** 2020-07-07 / **Last commit:** 2026-09-30
+**Stars:** 14893 / **Created at:** 2018-03-31 / **Last commit:** 2026-11-28
+
+**Topics:** #bugbounty #hacking #hacktoberfest #osint #reconnaissance #subdomain-enumeration #subdomains
+
+----
+
+### [swagger-jacker](https://github.com/cjihrig/swagger-jacker)
+
+Repository Url: https://github.com/cjihrig/swagger-jacker
+
+Repository Owner: [cjihrig](https://github.com/cjihrig)
+
+Description: Express API documentation generator
+
+**Stars:** 10 / **Created at:** 2017-01-07 / **Last commit:** 2023-12-26
+
+----
+
+### [sync.io](https://github.com/KhushalJangid/sync.io)
+
+Repository Url: https://github.com/KhushalJangid/sync.io
+
+Repository Owner: [KhushalJangid](https://github.com/KhushalJangid)
+
+Description: A simple and easy to use HTTP based file sharing server to aid platform independent wireless file sharing between multiple devices
+
+**Stars:** 95 / **Created at:** 2024-07-17 / **Last commit:** 2026-11-25
+
+**Topics:** #file-sharing #golang #hacktoberfest #hacktoberfest2024 #http-server #tailwind-css
+
+----
+
+### [temp-mail](https://github.com/mehmetkahya0/temp-mail)
+
+Repository Url: https://github.com/mehmetkahya0/temp-mail
+
+Repository Owner: [mehmetkahya0](https://github.com/mehmetkahya0)
+
+Description: TempMail is a simple web application that allows you to generate temporary email addresses and view the emails received by these addresses.
+
+**Stars:** 185 / **Created at:** 2024-03-16 / **Last commit:** 2026-11-28
+
+**Topics:** #ai #algorithms #api #api-client #api-rest #api-server #ascii #chatgpt #cursor #github #github-config #html #mail #nodejs #query #temp #temp-email #temp-mail #temp-mail-api #temp-mail-website
+
+----
+
+### [tmpmail](https://github.com/sdushantha/tmpmail)
+
+Repository Url: https://github.com/sdushantha/tmpmail
+
+Repository Owner: [sdushantha](https://github.com/sdushantha)
+
+Description: A temporary email right from your terminal written in POSIX sh
+
+**Stars:** 4194 / **Created at:** 2020-09-13 / **Last commit:** 2026-11-28
+
+**Topics:** #1secmail #aur #bash #commandline #disposable-email #linux #macos #posix #posix-sh #receive-emails #temporary-email #tmpmail
+
+----
+
+### [traccar](https://github.com/traccar/traccar)
+
+Repository Url: https://github.com/traccar/traccar
+
+Repository Owner: [traccar](https://github.com/traccar)
+
+Description: Open source GPS tracking platform - self-hosted or managed, 200+ device protocols
+
+**Stars:** 8201 / **Created at:** 2012-04-16 / **Last commit:** 2026-11-28
+
+**Topics:** #docker #fleet-management #gps #gps-tracking #hacktoberfest #iot #java #open-source #rest-api #self-hosted #telematics #traccar #vehicle-tracking
+
+----
+
+### [tracker-radar](https://github.com/duckduckgo/tracker-radar)
+
+Repository Url: https://github.com/duckduckgo/tracker-radar
+
+Repository Owner: [duckduckgo](https://github.com/duckduckgo)
+
+Description: Data set of top third party web domains with rich metadata about them
+
+**Stars:** 1751 / **Created at:** 2020-02-18 / **Last commit:** 2026-11-21
+
+----
+
+### [txtai](https://github.com/neuml/txtai)
+
+Repository Url: https://github.com/neuml/txtai
+
+Repository Owner: [neuml](https://github.com/neuml)
+
+Description: 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
+
+**Stars:** 13741 / **Created at:** 2020-08-09 / **Last commit:** 2026-11-28
+
+**Topics:** #agents #ai #ai-agents #embeddings #information-retrieval #language-model #large-language-models #llm #nlp #python #rag #retrieval-augmented-generation #search #search-engine #semantic-search #sentence-embeddings #transformers #txtai #vector-database #vector-search
+
+----
+
+### [unfurl](https://github.com/tomnomnom/unfurl)
+
+Repository Url: https://github.com/tomnomnom/unfurl
+
+Repository Owner: [tomnomnom](https://github.com/tomnomnom)
+
+Description: Pull out bits of URLs provided on stdin
+
+**Stars:** 1344 / **Created at:** 2018-02-26 / **Last commit:** 2026-11-25
+
+----
+
+### [updatable](https://github.com/nezhar/updatable)
+
+Repository Url: https://github.com/nezhar/updatable
+
+Repository Owner: [nezhar](https://github.com/nezhar)
+
+Description: Finds packages that require updates on a python environment
+
+**Stars:** 24 / **Created at:** 2017-05-30 / **Last commit:** 2026-11-09
+
+**Topics:** #dependencies #hacktoberfest #python #updates
+
+----
+
+### [voidauth](https://github.com/voidauth/voidauth)
+
+Repository Url: https://github.com/voidauth/voidauth
+
+Repository Owner: [voidauth](https://github.com/voidauth)
+
+Description: Single Sign-On for Your Self-Hosted Universe
+
+**Stars:** 2935 / **Created at:** 2025-04-18 / **Last commit:** 2026-11-27
+
+**Topics:** #authentication #docker #oidc #oidc-provider #proxy-auth #security #selfhosted #sso
+
+----
+
+### [waha](https://github.com/devlikeapro/waha)
+
+Repository Url: https://github.com/devlikeapro/waha
+
+Repository Owner: [devlikeapro](https://github.com/devlikeapro)
+
+Description: WAHA - WhatsApp HTTP API (REST API) that you can configure in a click! Multiple engines: WEBJS (browser based), NOWEB (websocket nodejs), GOWS (websocket go), WPP (browser)
+
+**Stars:** 7948 / **Created at:** 2020-10-20 / **Last commit:** 2026-11-28
+
+**Topics:** #ai-bot #bot #http-api #mcp #mcp-server #mcp-whatsapp #python-bot #whatsapp #whatsapp-api #whatsapp-automation #whatsapp-bot #whatsapp-chat #whatsapp-mcp #whatsapp-web #whatsapp-web-api
+
+----
+
+### [wallabag](https://github.com/wallabag/wallabag)
+
+Repository Url: https://github.com/wallabag/wallabag
+
+Repository Owner: [wallabag](https://github.com/wallabag)
+
+Description: wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
+
+**Stars:** 13070 / **Created at:** 2013-04-03 / **Last commit:** 2026-11-27
+
+**Topics:** #hacktoberfest #php #read-it-later #self-hosted #symfony #symfony-application #wallabag
+
+----
+
+### [yfinance](https://github.com/ranaroussi/yfinance)
+
+Repository Url: https://github.com/ranaroussi/yfinance
+
+Repository Owner: [ranaroussi](https://github.com/ranaroussi)
+
+Description: Download market data from Yahoo! Finance's API
+
+**Stars:** 26032 / **Created at:** 2017-05-21 / **Last commit:** 2026-11-28
+
+**Topics:** #financial-data #fix-yahoo-finance #market-data #pandas #python #stock-data #yahoo-finance #yahoo-finance-api
+
+----
+
+### [ytconverter](https://github.com/kaifcodec/ytconverter)
+
+Repository Url: https://github.com/kaifcodec/ytconverter
+
+Repository Owner: [kaifcodec](https://github.com/kaifcodec)
+
+Description: The ytconverter is a CLI tool for downloading YouTube videos in various format directly from the terminal. It leverages popular libraries (yt-dlp) and frameworks within the Python ecosystem to handle video downloading, format conversion, metadata handling and many more!
+
+**Stars:** 692 / **Created at:** 2025-12-11 / **Last commit:** 2026-11-27
+
+**Topics:** #cli #ffmpeg #linux-tool #linux-youtube-downloader #python #termux-tool #yotube-vido-downloader #youtube-dl #youtube-downloader #yt-dlp #yt-dlp-wrapper #ytconverter
+
+----
+
+### [zeek](https://github.com/zeek/zeek)
+
+Repository Url: https://github.com/zeek/zeek
+
+Repository Owner: [zeek](https://github.com/zeek)
+
+Description: Zeek is a powerful network analysis framework that is much different from the typical IDS you may know.
+
+**Stars:** 8293 / **Created at:** 2012-07-06 / **Last commit:** 2026-11-28
+
+**Topics:** #bro #dfir #ndr #network-monitoring #nsm #pcap #security #zeek
 
 ----
 
