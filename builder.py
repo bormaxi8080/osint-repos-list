@@ -10,6 +10,7 @@ import sys
 import threading
 import time
 from datetime import datetime
+from pathlib import Path
 
 import requests
 from colorama import Fore, init
@@ -50,16 +51,19 @@ DESCRIPTION_TEXT = (
 )
 CURRENT_YEAR = datetime.now().year
 COPYRIGHT_TEXT = f"(c) OSINTech, {CURRENT_YEAR}, All rights reserved"
-REPOS_SUMMARY_PATH = "repos_summary.json"
+ROOT = Path(__file__).resolve().parent
+DATA_DIR = ROOT / "data"
+VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+REPOS_SUMMARY_PATH = DATA_DIR / "repos_summary.json"
 PDF_NAME_PREFIX = "OSINT_Repositories_"
-PDF_OUTPUT_DIR = "pdf"
-STARRED_REPOS_JSON_PATH = "starred_repos.json"
-STARRED_REPOS_PREVIOUS_JSON_PATH = "starred_repos_previous.json"
-STARRED_CONTRIBUTORS_JSON_PATH = "starred_contributors.json"
-STARRED_TOPICS_JSON_PATH = "starred_topics.json"
-STARRED_REPOS_HTML_PATH = "starred_repos.html"
-STARRED_REPOS_STATE_PATH = "starred_repos_state.json"
-CONTRIBUTOR_CACHE_PATH = "contributor_cache.json"
+PDF_OUTPUT_DIR = DATA_DIR / "pdf"
+STARRED_REPOS_JSON_PATH = DATA_DIR / "starred_repos.json"
+STARRED_REPOS_PREVIOUS_JSON_PATH = DATA_DIR / "starred_repos_previous.json"
+STARRED_CONTRIBUTORS_JSON_PATH = DATA_DIR / "starred_contributors.json"
+STARRED_TOPICS_JSON_PATH = DATA_DIR / "starred_topics.json"
+STARRED_REPOS_HTML_PATH = DATA_DIR / "starred_repos.html"
+STARRED_REPOS_STATE_PATH = DATA_DIR / "starred_repos_state.json"
+CONTRIBUTOR_CACHE_PATH = DATA_DIR / "contributor_cache.json"
 
 
 def _load_generation_state():
@@ -550,6 +554,14 @@ def _resolve_contributors_json_path(path):
     return path
 
 
+def _public_repos(repos):
+    """Do not include private stars in distributable outputs."""
+    return [
+        r for r in repos
+        if r.get("private") is False and r.get("visibility", "public") == "public"
+    ]
+
+
 def generate_markdown_documents(
     repos_json_path=STARRED_REPOS_JSON_PATH,
     contributors_json_path=STARRED_CONTRIBUTORS_JSON_PATH
@@ -603,15 +615,16 @@ def generate_markdown_documents(
     )
 
     print(Fore.YELLOW + "Saving document data...")
-    _save_document("starred_repos.md", md_document)
+    _save_document(DATA_DIR / "starred_repos.md", md_document)
     print(Fore.GREEN + "Done")
 
     print(Fore.YELLOW + "Generating random repos data...")
-    random_sample_size = min(100, len(repos))
+    public_repos = _public_repos(repos)
+    random_sample_size = min(100, len(public_repos))
     random_indices = sorted(
-        random.sample(range(len(repos)), k=random_sample_size)
+        random.sample(range(len(public_repos)), k=random_sample_size)
     )
-    random_repos = [repos[idx] for idx in random_indices]
+    random_repos = [public_repos[idx] for idx in random_indices]
     random_sorted_repos = sorted(random_repos, key=lambda x: x['name'])
     md_document_random = build_repos_markdown(
         repos=random_sorted_repos,
@@ -622,8 +635,8 @@ def generate_markdown_documents(
     )
 
     print(Fore.YELLOW + "Saving random document data...")
-    _save_json_document("starred_repos_random.json", random_repos)
-    _save_document("starred_repos_random.md", md_document_random)
+    _save_json_document(DATA_DIR / "starred_repos_random.json", random_repos)
+    _save_document(DATA_DIR / "starred_repos_random.md", md_document_random)
     print(Fore.GREEN + "Done")
 
     print(Fore.YELLOW + "Generating contributors data...")
@@ -635,7 +648,7 @@ def generate_markdown_documents(
     )
 
     print(Fore.YELLOW + "Saving document data...")
-    _save_document("starred_contributors.md", md_document_contributors)
+    _save_document(DATA_DIR / "starred_contributors.md", md_document_contributors)
     print(Fore.GREEN + "Done")
     return True
 
@@ -716,6 +729,10 @@ def generate_json_documents(create_new_version=False, rewrite_contributors=False
                 "completed_owners": []
             })
 
+    starred_repos = _public_repos(starred_repos)
+    if not starred_repos:
+        print(Fore.RED + "No public repositories fetched. Keeping existing data.")
+        return False
     print(Fore.CYAN + f"Repos fetched: {len(starred_repos)}")
 
     # Save repos JSON
@@ -895,7 +912,7 @@ def generate_topics_json(
     repos_json_path=STARRED_REPOS_JSON_PATH,
     output_path=STARRED_TOPICS_JSON_PATH
 ):
-    """Build starred_topics.json from starred repos data."""
+    """Build data/starred_topics.json from starred repos data."""
     if not os.path.exists(repos_json_path):
         print(Fore.RED + f"Missing file: {repos_json_path}")
         return False
@@ -1045,7 +1062,8 @@ def generate_pdf_from_json(
     contributors_json_path=STARRED_CONTRIBUTORS_JSON_PATH,
     output_path=None,
     include_new_version_section=False,
-    previous_repos_json_path=STARRED_REPOS_PREVIOUS_JSON_PATH
+    previous_repos_json_path=STARRED_REPOS_PREVIOUS_JSON_PATH,
+    preview=False
 ):
     """Generate the PDF from existing JSON files."""
     if not os.path.exists(repos_json_path):
@@ -1079,6 +1097,8 @@ def generate_pdf_from_json(
         print(Fore.CYAN + f"Newly added repositories: {len(newly_added_repos)}")
 
     document_date = f"Generated at: {datetime.now().date().strftime('%Y-%m-%d')}"
+    if preview and output_path is None:
+        output_path = DATA_DIR / "preview" / "preview.pdf"
     if output_path is None:
         date_stamp = datetime.now().strftime("%Y.%m.%d")
         output_path = os.path.join(
@@ -1149,7 +1169,7 @@ def generate_pdf_from_json(
         newly_added,
         newly_added_repos
     )
-    if success:
+    if success and not preview:
         summary_entries = [
             entry
             for entry in summary_entries
@@ -1171,6 +1191,9 @@ def _parse_args(argv):
     parser = argparse.ArgumentParser(
         description="Build starred repos/contributors markdown and PDF documents."
     )
+    parser.add_argument("--version", action="version", version=VERSION)
+    parser.add_argument("--preview", action="store_true",
+                        help="Use with -m pdf to write data/preview/preview.pdf without changing the issue history.")
     parser.add_argument(
         "--mode",
         "-m",
@@ -1186,8 +1209,8 @@ def _parse_args(argv):
         "--new-version",
         action="store_true",
         help=(
-            "Enable snapshot workflow: save current starred_repos.json as "
-            "starred_repos_previous.json before update, and include newly added "
+            "Save data/starred_repos.json as "
+            "data/starred_repos_previous.json before update, and include newly added "
             "repositories section in PDF."
         )
     )
@@ -1228,7 +1251,7 @@ def _resolve_new_version_mode(args):
         print(
             Fore.YELLOW
             + (
-                "Full mode detected without existing starred_repos.json. "
+                "Full mode detected without existing data/starred_repos.json. "
                 "New version workflow skipped for this first run."
             )
         )
@@ -1236,7 +1259,7 @@ def _resolve_new_version_mode(args):
     print(
         Fore.CYAN
         + (
-            "Full mode detected with existing starred_repos.json. "
+            "Full mode detected with existing data/starred_repos.json. "
             "New version workflow enabled automatically."
         )
     )
@@ -1246,6 +1269,9 @@ def _resolve_new_version_mode(args):
 def main():
     """Run the builder based on CLI mode."""
     args = _parse_args(sys.argv[1:])
+    if args.preview and args.mode != "pdf":
+        sys.exit("--preview requires --mode pdf")
+    DATA_DIR.mkdir(exist_ok=True)
     new_version_mode = _resolve_new_version_mode(args)
 
     if args.mode == "json":
@@ -1265,7 +1291,7 @@ def main():
 
     if args.mode == "pdf":
         success = generate_pdf_from_json(
-            include_new_version_section=new_version_mode
+            include_new_version_section=new_version_mode, preview=args.preview
         )
         if not success:
             sys.exit(1)

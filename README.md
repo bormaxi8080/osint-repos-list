@@ -8,7 +8,7 @@ The collection is built from GitHub starred repositories and their owners. Metad
 
 | Resource | What it contains |
 | --- | --- |
-| [Public sample](starred_repos_random.md) | 100 sampled repositories with metadata, generated 11 December 2026 |
+| [Public sample](data/starred_repos_random.md) | 100 sampled repositories with metadata, generated 11 December 2026 |
 | Linked Substack release, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
 | Python generator | Code for building your own collection from GitHub stars |
 
@@ -75,11 +75,26 @@ python3 builder.py -m topics
 python3 builder.py -m startme
 ```
 
+## File layout
+
+All dataset paths resolve from the directory containing `builder.py`, including when run from another directory. See the [architecture diagram](data/ai_github_indexer_architecture.pdf) and [dated counts](data/repos_summary.json).
+
+| Path under `data/` | Contents |
+| --- | --- |
+| `starred_repos.json`, `starred_repos_previous.json` | Full snapshot and comparison baseline |
+| `starred_contributors.json`, `starred_topics.json` | Owner and topic data |
+| `starred_repos.md`, `starred_contributors.md`, `starred_repos.html` | Full exports |
+| [Sample JSON](data/starred_repos_random.json) and [Markdown](data/starred_repos_random.md) | Up to 100 public repositories |
+| `pdf/OSINT_Repositories_YYYY.MM.DD.pdf` | Dated issues. Summary entries store basenames relative to this folder |
+| `contributor_cache.json`, `starred_repos_state.json` | Local cache and resumable checkpoints |
+
+Keep full files, previews and caches out of public commits. Only the sample pair, dated counts and diagram are tracked here. For an existing installation, move your local exports and the complete `pdf/` directory into `data/` before rebuilding. Preserve newer copies if names collide. Use `python builder.py -m pdf --preview` for an isolated check at `data/preview/preview.pdf` without updating the archive or summary. Add `--new-version` to include additions.
+
 ## Compare snapshots
 
-If `starred_repos.json` already exists, full mode automatically enables the new-version workflow:
+If `data/starred_repos.json` already exists, full mode automatically enables the new-version workflow:
 
-1. Copy the current JSON to `starred_repos_previous.json` before refreshing.
+1. Copy the current JSON to `data/starred_repos_previous.json` before refreshing.
 2. Compare the current and previous snapshots.
 3. Include a newly added repositories section in the PDF, followed by the full repository and contributor sections.
 
@@ -93,7 +108,7 @@ The flag also works with `-m json` and `-m pdf`. Markdown generation remains unc
 
 ## Explore the results
 
-Open the [public sample](starred_repos_random.md) and use your browser’s Find function to search names, descriptions, or topics. The generated collection can also be searched as Markdown or processed as JSON. Image badges were removed from generated Markdown to keep large documents manageable.
+Open the [public sample](data/starred_repos_random.md) and use your browser’s Find function to search names, descriptions, or topics. The generated collection can also be searched as Markdown or processed as JSON. Image badges were removed from generated Markdown to keep large documents manageable.
 
 ![Markdown output example](./img/starred_repos.md.2.png)
 

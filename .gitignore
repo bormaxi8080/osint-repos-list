@@ -149,3 +149,13 @@ starred_repos.html
 OSINT_Repositories_*.pdf
 /fonts/SC.ttf
 /fonts/KR.ttf
+
+# Generated data is local unless explicitly listed for publication.
+/data/*
+!/data/starred_repos_random.json
+!/data/starred_repos_random.md
+!/data/repos_summary.json
+!/data/ai_github_indexer_architecture.pdf
+contributor_cache.json
+starred_repos_state.json
+starred_contributor.json
