@@ -1,6 +1,5 @@
 """Text sanitization helpers for PDF output."""
 
-from .pdf_fonts import PDF_FONT_STATE
 
 _EMOJI_RANGES = (
     (0x1F1E6, 0x1F1FF),
@@ -56,32 +55,6 @@ def _strip_emoji(text):
     )
 
 
-def _font_supports_codepoint(widths, codepoint):
-    if isinstance(widths, dict):
-        return codepoint in widths
-    if isinstance(widths, (list, tuple)):
-        return 0 <= codepoint < len(widths) and widths[codepoint] != 0
-    return True
-
-
-def _filter_text_for_current_font(pdf, text):
-    font = getattr(pdf, "current_font", None)
-    if not isinstance(font, dict):
-        return text
-    widths = font.get("cw")
-    if widths is None:
-        return text
-
-    cleaned = []
-    for ch in text:
-        if ch == "\n":
-            cleaned.append(ch)
-            continue
-        if _font_supports_codepoint(widths, ord(ch)):
-            cleaned.append(ch)
-    return "".join(cleaned)
-
-
 def _sanitize_pdf_text(text, pdf=None):
     """Normalize text for PDF output with safe fallbacks."""
     if text is None:
@@ -90,9 +63,7 @@ def _sanitize_pdf_text(text, pdf=None):
         text = str(text)
     text = text.replace("\r\n", "\n").replace("\r", "\n")
     text = _strip_control_chars(text)
-    if PDF_FONT_STATE["supports_unicode"]:
-        text = _strip_emoji(text)
-        if pdf is not None:
-            text = _filter_text_for_current_font(pdf, text)
-        return text
-    return text.encode("latin-1", errors="ignore").decode("latin-1")
+    text = _strip_emoji(text)
+    if pdf is not None:
+        pdf.unsupported.update(ord(c) for c in text if c != "\n" and ord(c) not in pdf.coverage)
+    return text

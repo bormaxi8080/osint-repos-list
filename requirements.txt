@@ -1,4 +1,8 @@
-urllib3
-colorama
-requests==2.32.4
-fpdf2
+urllib3==2.8.1
+colorama==0.4.6
+requests==2.34.2
+fpdf2==2.8.8
+uharfbuzz==0.57.0
+fonttools==4.69.1
+Pillow==13.0.0
+defusedxml==0.7.1

@@ -8,11 +8,11 @@ The collection is built from GitHub starred repositories and their owners. Metad
 
 | Resource | What it contains |
 | --- | --- |
-| [Public sample](starred_repos_random.md) | 100 sampled repositories, with owners, descriptions, topics, stars, and update information; generated 14 November 2026 |
-| Full snapshot, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
+| [Public sample](starred_repos_random.md) | 100 sampled repositories with metadata, generated 11 December 2026 |
+| Linked Substack release, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
 | Python generator | Code for building your own collection from GitHub stars |
 
-**The 4,484 figure describes the full snapshot, not the 100-record public sample.** Counts are dated snapshot values, not a live total.
+The 11 December 2026 snapshot covers 4,614 repositories, including 41 additions. The linked November publication describes an earlier issue.
 
 [Full release and available downloads](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b) · [Publication and subscription details](https://osintech.substack.com/about)
 
@@ -35,6 +35,15 @@ Repository names and owners, descriptions, topics, popularity indicators, and up
 ## Quick start
 
 Clone this repository and configure a GitHub API token in the `GITHUB_API_TOKEN` environment variable. Keep the token outside tracked files. See [GitHub token documentation](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token).
+
+Use Python 3.11+ from the project root. For a fresh environment run
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --only-binary=:all: -r requirements.txt
+python -m modules.font_assets --download
+```
 
 Run the generator from the repository directory:
 
@@ -104,4 +113,10 @@ Tools and techniques are documented for informational, educational, and informat
 
 ## Rights and reuse
 
-The [MIT License](LICENSE) covers the original generator. Repository descriptions and externally sourced metadata retain their original terms. The font file `fonts/ArialUnicode.ttf` is Arial Unicode MS by Agfa Monotype and is outside MIT. Verify separate redistribution rights before packaging it. The PDF generator also supports Noto Sans with its own [font license](https://github.com/notofonts/latin-greek-cyrillic/blob/main/OFL.txt).
+The [MIT License](LICENSE) covers the original generator. Repository descriptions and externally sourced metadata retain their original terms. See the [Noto licenses and setup](fonts/README.md) for PDF typography.
+
+## Migration and releases
+
+The proprietary font was removed from Git history on 17 December 2026. Preserve your local datasets and independent changes before switching to a fresh clone. Never merge an old branch into the rewritten history. Historical PDFs remain unchanged.
+
+[Release process](VERSIONING.md) · [Changelog](CHANGELOG.md)

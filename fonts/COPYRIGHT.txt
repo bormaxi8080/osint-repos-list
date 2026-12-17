@@ -1,0 +1,12 @@
+CanadianAboriginal.ttf — Copyright 2018-2022 Google LLC. All Rights Reserved.
+Devanagari.ttf — Copyright 2015-2022 Google Inc. All Rights Reserved.
+EgyptianHieroglyphs.ttf — Copyright 2017 Google Inc. All Rights Reserved.
+KR.ttf — © 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Math.ttf — Copyright 2018 Google LLC. All Rights Reserved.
+NotoSans-Bold.ttf — Copyright 2015-2021 Google LLC. All Rights Reserved.
+NotoSans-Regular.ttf — Copyright 2015-2021 Google LLC. All Rights Reserved.
+NotoSansArabic-Regular.ttf — Copyright 2015-2021 Google LLC. All Rights Reserved.
+NotoSansSymbols-Regular.ttf — Copyright 2016 Google LLC. All Rights Reserved.
+NotoSansSymbols2-Regular.ttf — Copyright 2017 Google Inc. All Rights Reserved.
+SC.ttf — © 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Samaritan.ttf — Copyright 2017 Google Inc. All Rights Reserved.

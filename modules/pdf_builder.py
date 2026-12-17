@@ -367,6 +367,9 @@ def save_pdf_from_data(
 
         _pdf_draw_separator(pdf)
 
+    if pdf.unsupported:
+        codes = ", ".join(f"U+{cp:04X}" for cp in sorted(pdf.unsupported))
+        print(Fore.YELLOW + f"Missing Noto glyphs: {codes}")
     pdf.output(path)
     print(Fore.GREEN + f"Document saved: {path}")
     return True

@@ -1,95 +1,30 @@
-"""Font configuration helpers for PDF output."""
+"""Typography shared by PDF layout, measurement and rendering."""
+import re
 
-import os
-
+from .font_assets import ROOT, prepare
 from .pdf_fpdf import FPDF
 
-PDF_FONT_STATE = {
-    "family": "Helvetica",
-    "supports_unicode": False,
-    "has_bold": True
-}
+FALLBACKS = (
+    "SC", "KR", "NotoSansArabic-Regular", "Devanagari", "NotoSansSymbols2-Regular",
+    "NotoSansSymbols-Regular", "Math", "Samaritan", "CanadianAboriginal",
+    "EgyptianHieroglyphs",
+)
+COMPLEX = re.compile(r"[\u0600-\u06ff\u0900-\u097f]")
 
 
 def _configure_pdf_fonts(pdf):
-    """Try to load a Unicode-capable font; fall back to core fonts."""
-    base_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), os.pardir))
-    candidates = [
-        (
-            "NotoSans",
-            os.path.join(base_dir, "fonts", "NotoSans-Regular.ttf"),
-            os.path.join(base_dir, "fonts", "NotoSans-Bold.ttf")
-        ),
-        (
-            "DejaVuSans",
-            os.path.join(base_dir, "fonts", "DejaVuSans.ttf"),
-            os.path.join(base_dir, "fonts", "DejaVuSans-Bold.ttf")
-        ),
-        (
-            "ArialUnicodeLocal",
-            os.path.join(base_dir, "fonts", "ArialUnicode.ttf"),
-            None
-        ),
-        (
-            "DejaVuSansSys",
-            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
-        ),
-        (
-            "LiberationSans",
-            "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
-            "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
-        ),
-        (
-            "ArialUnicodeMS",
-            "/Library/Fonts/Arial Unicode.ttf",
-            None
-        ),
-        (
-            "ArialUnicodeMS2",
-            "/System/Library/Fonts/Supplemental/Arial Unicode.ttf",
-            None
-        ),
-        (
-            "ArialUnicodeMS3",
-            "/System/Library/Fonts/Supplemental/Arial Unicode MS.ttf",
-            None
-        )
-    ]
-
-    for family, regular_path, bold_path in candidates:
-        if not regular_path or not os.path.isfile(regular_path):
-            continue
-        try:
-            pdf.add_font(family, "", regular_path)
-        except (OSError, RuntimeError, ValueError):
-            continue
-
-        PDF_FONT_STATE["family"] = family
-        PDF_FONT_STATE["supports_unicode"] = True
-        PDF_FONT_STATE["has_bold"] = False
-
-        bold_path = bold_path if bold_path and os.path.isfile(bold_path) else None
-        if bold_path:
-            try:
-                pdf.add_font(family, "B", bold_path)
-                PDF_FONT_STATE["has_bold"] = True
-            except (OSError, RuntimeError, ValueError):
-                PDF_FONT_STATE["has_bold"] = False
-        return
+    prepare(download=True)
+    pdf.add_font("NotoSans", fname=ROOT / "NotoSans-Regular.ttf")
+    pdf.add_font("NotoSans", style="B", fname=ROOT / "NotoSans-Bold.ttf")
+    for family in FALLBACKS:
+        pdf.add_font(family, fname=ROOT / (family + ".ttf"))
+    pdf.set_fallback_fonts(list(FALLBACKS), exact_match=False)
+    pdf.coverage = set().union(*(font.cmap for font in pdf.fonts.values()))
+    pdf.unsupported = set()
 
 
 def _set_pdf_font(pdf, bold=False, size=11):
-    """Set the current PDF font based on loaded font capabilities."""
-    if bold:
-        if PDF_FONT_STATE["has_bold"]:
-            pdf.set_font(PDF_FONT_STATE["family"], style="B", size=size)
-        elif PDF_FONT_STATE["family"] != "Helvetica":
-            pdf.set_font("Helvetica", style="B", size=size)
-        else:
-            pdf.set_font(PDF_FONT_STATE["family"], style="B", size=size)
-        return
-    pdf.set_font(PDF_FONT_STATE["family"], style="", size=size)
+    pdf.set_font("NotoSans", style="B" if bold else "", size=size)
 
 
 if FPDF is not None:
@@ -100,6 +35,27 @@ if FPDF is not None:
             super().__init__(*args, **kwargs)
             self.footer_text = ""
             self.footer_show_page_number = True
+
+        # Measure and draw complex scripts with the same shaping settings.
+        def get_string_width(self, s, *args, **kwargs):
+            if not COMPLEX.search(s):
+                return super().get_string_width(s, *args, **kwargs)
+            previous = self.text_shaping
+            self.set_text_shaping(True)
+            try:
+                return super().get_string_width(s, *args, **kwargs)
+            finally:
+                self.text_shaping = previous
+
+        def cell(self, w=None, h=None, text="", *args, **kwargs):
+            if not COMPLEX.search(text):
+                return super().cell(w, h, text, *args, **kwargs)
+            previous = self.text_shaping
+            self.set_text_shaping(True)
+            try:
+                return super().cell(w, h, text, *args, **kwargs)
+            finally:
+                self.text_shaping = previous
 
         def footer(self):
             footer_text = getattr(self, "footer_text", "")
