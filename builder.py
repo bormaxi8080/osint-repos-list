@@ -310,11 +310,6 @@ def _get_github_headers():
 
 def fetch_contributor(contributor_login, headers, max_retries=3):
     """Fetch GitHub contributor data with retry handling."""
-    not_found = (
-        "{'message': 'Not Found', "
-        "'documentation_url': 'https://docs.github.com/rest/users/users#get-a-user'}"
-    )
-
     for attempt in range(max_retries):
         try:
             # Use smart rate limiter instead of fixed sleep
@@ -330,10 +325,9 @@ def fetch_contributor(contributor_login, headers, max_retries=3):
             RATE_LIMITER.update_from_response(res)
 
             result = res.json()
-            if str(result) == not_found:
-                return None
-            else:
+            if res.ok and isinstance(result, dict) and result.get("login"):
                 return result
+            return None
 
         except (requests.exceptions.ConnectionError,
                 requests.exceptions.Timeout,
@@ -653,6 +647,16 @@ def generate_markdown_documents(
     return True
 
 
+def _owner_records(repos, contributors):
+    """Fall back to repository owner metadata instead of rendering API errors."""
+    valid = {row["login"]: row for row in contributors if row.get("login") and row.get("html_url")}
+    owners = {r["owner"]["login"]: r["owner"] for r in repos}
+    return [
+        valid[login] if login in valid and valid[login].get("id") == owner.get("id") else owner
+        for login, owner in sorted(owners.items())
+    ]
+
+
 def generate_json_documents(create_new_version=False, rewrite_contributors=False):
     """Fetch GitHub data and generate JSON files with checkpoint/resume support."""
     print(Fore.GREEN + "Welcome to GitHub starred repos builder!")
@@ -681,7 +685,7 @@ def generate_json_documents(create_new_version=False, rewrite_contributors=False
         last_page = False
 
     if state and state.get("phase") in ("contributors", "done"):
-        starred_repos = state.get("repos", [])
+        starred_repos = _public_repos(state.get("repos", []))
         fetched_page = state.get("fetched_page", 1)
         last_page = state.get("last_page", True)
         starred_owners = state.get("contributors", [])
@@ -737,7 +741,7 @@ def generate_json_documents(create_new_version=False, rewrite_contributors=False
 
     # Save repos JSON
     print(Fore.YELLOW + "Saving repos JSON data...")
-    if create_new_version:
+    if create_new_version and not (state and state.get("phase") in ("contributors", "done")):
         snapshot_result = _save_previous_repos_snapshot()
         if snapshot_result is False:
             return False
@@ -898,7 +902,7 @@ def generate_json_documents(create_new_version=False, rewrite_contributors=False
         log_info(f"Contributor cache saved: {len(contributor_cache)} entries")
 
     log_debug("Saving final contributors JSON...")
-    _save_json_document(STARRED_CONTRIBUTORS_JSON_PATH, starred_owners)
+    _save_json_document(STARRED_CONTRIBUTORS_JSON_PATH, _owner_records(starred_repos, starred_owners))
     log_info("Done")
 
     # Clear checkpoint on successful completion

@@ -16,6 +16,14 @@ class Layout(unittest.TestCase):
             if key.endswith("_PATH") or key == "PDF_OUTPUT_DIR":
                 self.assertEqual(getattr(builder, key).parent, builder.DATA_DIR)
 
+    def test_api_errors_never_become_empty_owner_cards(self):
+        owner = {"login": "example", "id": 42, "html_url": "https://example.com"}
+        repos = [{"owner": owner}] * 2
+        for row in ({"message": "Not Found"}, dict(owner, id=1)):
+            self.assertEqual(builder._owner_records(repos, [row]), [owner])
+        full = dict(owner, name="Example")
+        self.assertEqual(builder._owner_records(repos, [full]), [full])
+
     def test_public_files(self):
         allowed = {"repos_summary.json", "starred_repos_random.json",
                    "starred_repos_random.md", "ai_github_indexer_architecture.pdf"}

@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.2.1](https://github.com/bormaxi8080/osint-repos-list/tree/v0.2.1) - 2026-12-17
+
+- Refresh the public 100-entry sample and dated count for 17 December. The full release remains private.
+- Use repository owner details when the profile API returns errors or stale identities. Preserve the comparison baseline when resuming contributor collection.
+
 ## [0.2.0](https://github.com/bormaxi8080/osint-repos-list/tree/v0.2.0) - 2026-12-17
 
 - Move the diagram, summary and sample into data/. Move local datasets, state, cache and the complete pdf/ directory there before generating. Stop tracking the contributor cache.

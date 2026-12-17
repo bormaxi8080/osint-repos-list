@@ -8,11 +8,11 @@ The collection is built from GitHub starred repositories and their owners. Metad
 
 | Resource | What it contains |
 | --- | --- |
-| [Public sample](data/starred_repos_random.md) | 100 sampled repositories with metadata, generated 11 December 2026 |
+| [Public sample](data/starred_repos_random.md) | 100 sampled repositories with metadata, generated 17 December 2026 |
 | Linked Substack release, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
 | Python generator | Code for building your own collection from GitHub stars |
 
-The 11 December 2026 snapshot covers 4,614 repositories, including 41 additions. The linked November publication describes an earlier issue.
+The 17 December 2026 snapshot covers 4,633 public repositories, including 23 additions. The linked November publication describes an earlier issue.
 
 [Full release and available downloads](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b) · [Publication and subscription details](https://osintech.substack.com/about)
 
@@ -103,6 +103,8 @@ You can explicitly request this workflow:
 ```bash
 python3 builder.py -m full --new-version
 ```
+
+Refreshes keep public repositories only. If GitHub does not return a usable owner profile, the generator uses the repository’s owner login and link.
 
 The flag also works with `-m json` and `-m pdf`. Markdown generation remains unchanged. Preserve the relevant snapshot files when comparing releases.
 
