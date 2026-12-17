@@ -4,15 +4,17 @@ A repository-metadata collection and Python generator for OSINT, data collection
 
 The collection is built from GitHub starred repositories and their owners. Metadata supports discovery and comparison; inclusion or a star does not establish that a tool is safe, maintained, or suitable for a particular investigation.
 
+Dataset updates use dates only. They never change the [project version](VERSION), changelog or release tags. See [release rules](VERSIONING.md).
+
 ## Public sample and full collection
 
 | Resource | What it contains |
 | --- | --- |
-| [Public sample](data/starred_repos_random.md) | 100 sampled repositories with metadata, generated 17 December 2026 |
+| [Public sample](data/starred_repos_random.md) | Up to 100 public repositories with a generation date in the sample |
 | Linked Substack release, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
 | Python generator | Code for building your own collection from GitHub stars |
 
-The 17 December 2026 snapshot covers 4,633 public repositories, including 23 additions. The linked November publication describes an earlier issue.
+See [dated counts](data/repos_summary.json) for each full snapshot. The linked November publication describes an earlier issue.
 
 [Full release and available downloads](https://osintech.substack.com/p/osint-repos-intelligence-dataset-62b) · [Publication and subscription details](https://osintech.substack.com/about)
 
