@@ -101,3 +101,7 @@ Tools and techniques are documented for informational, educational, and informat
 ## Support and contact
 
 [OSINTech on Substack](https://substack.com/@osintech) · [LinkedIn](https://www.linkedin.com/in/osintech/) · [Support OSINTech](https://www.buymeacoffee.com/osintech)
+
+## Rights and reuse
+
+The [MIT License](LICENSE) covers the original generator. Repository descriptions and externally sourced metadata retain their original terms. The font file `fonts/ArialUnicode.ttf` is Arial Unicode MS by Agfa Monotype and is outside MIT. Verify separate redistribution rights before packaging it. The PDF generator also supports Noto Sans with its own [font license](https://github.com/notofonts/latin-greek-cyrillic/blob/main/OFL.txt).
