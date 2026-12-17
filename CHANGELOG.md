@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.2.3](https://github.com/bormaxi8080/osint-repos-list/tree/v0.2.3) - 2026-12-17
+
+- Update project documentation.
+
 ## [0.2.2](https://github.com/bormaxi8080/osint-repos-list/tree/v0.2.2) - 2026-12-17
 
 - Separate project releases from dataset publication. Add a read-only release check to reject mixed commits and version tags on data updates.
