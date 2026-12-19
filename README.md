@@ -10,7 +10,7 @@ Dataset updates use dates only. They never change the [project version](VERSION)
 
 | Resource | What it contains |
 | --- | --- |
-| [Public sample](data/starred_repos_random.md) | Up to 100 public repositories with a generation date in the sample |
+| [Public sample](data/starred_repos_random.md) · [PDF](data/starred_repos_random.pdf) | Up to 100 public repositories with a generation date in the sample |
 | Linked Substack release, 14 November 2026 | 4,484 repositories; the release reports 15 additions since the previous update |
 | Python generator | Code for building your own collection from GitHub stars |
 
@@ -54,6 +54,8 @@ python3 builder.py
 ```
 
 Full generation runs JSON → Topics → Markdown → PDF → start.me HTML. This project works with GitHub, not GitLab or Bitbucket. Large collections can take time to process.
+
+The first page uses the OSINTech on-light lockup from osintech-brand v1.16.0, aligned to the right of the credits. The public PDF sample contains only records and owner fields from the public JSON sample.
 
 ## Output modes
 

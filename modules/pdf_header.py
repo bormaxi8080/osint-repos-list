@@ -126,7 +126,7 @@ def _write_header_section(
             config["copyright_link_url"],
             max_width
         )
-        image_path = os.path.join(BASE_DIR, "img", "osintech.jpeg")
+        image_path = os.path.join(BASE_DIR, "img", "lockup-on-light.png")
         _draw_header_image(pdf, image_path, y_top, text_width, max_width, line_height)
         pdf.ln(5)
     else:

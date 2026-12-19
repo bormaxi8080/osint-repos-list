@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.4.0](https://github.com/bormaxi8080/osint-repos-list/tree/v0.4.0) - 2026-12-19
+
+- Replace the portrait with the right-aligned OSINTech lockup on the PDF contents page and link the public sample PDF.
+
 ## [0.3.0](https://github.com/bormaxi8080/osint-repos-list/tree/v0.3.0) - 2026-12-19
 
 - Style research PDFs with the OSINTech print palette, linked running folios and section bookmarks.

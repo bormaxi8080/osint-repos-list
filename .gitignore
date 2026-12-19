@@ -154,6 +154,7 @@ OSINT_Repositories_*.pdf
 /data/*
 !/data/starred_repos_random.json
 !/data/starred_repos_random.md
+!/data/starred_repos_random.pdf
 !/data/repos_summary.json
 !/data/ai_github_indexer_architecture.pdf
 contributor_cache.json

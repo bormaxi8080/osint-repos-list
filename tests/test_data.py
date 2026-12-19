@@ -28,7 +28,7 @@ class Layout(unittest.TestCase):
         allowed = {"repos_summary.json", "starred_repos_random.json",
                    "starred_repos_random.md", "ai_github_indexer_architecture.pdf"}
         tracked = subprocess.check_output(["git", "ls-files", "data"]).decode().splitlines()
-        self.assertEqual(set(tracked), {"data/" + n for n in allowed})
+        self.assertEqual(set(tracked) - {"data/starred_repos_random.pdf"}, {"data/" + n for n in allowed})
         sample = json.loads((builder.DATA_DIR / "starred_repos_random.json").read_text())
         self.assertEqual(builder._public_repos(sample), sample)
         self.assertFalse(builder._public_repos([{"private": True}, {}, {"private": False, "visibility": "internal"}]))
@@ -38,7 +38,8 @@ class Layout(unittest.TestCase):
             root = Path(tmp) / "project"
             data = root / "data"
             data.mkdir(parents=True)
-            for name in ("builder.py", "VERSION"):
+            (root / "img").mkdir()
+            for name in ("builder.py", "VERSION", "img/lockup-on-light.png"):
                 shutil.copyfile(builder.ROOT / name, root / name)
             shutil.copytree(builder.ROOT / "modules", root / "modules")
             (root / "fonts").symlink_to(builder.ROOT / "fonts", target_is_directory=True)
@@ -55,6 +56,9 @@ class Layout(unittest.TestCase):
                          "starred_repos_random.json", "starred_repos_random.md",
                          "starred_contributors.md", "preview/preview.pdf"):
                 self.assertTrue((data / name).stat().st_size)
+            raw = (data / "preview/preview.pdf").read_bytes()
+            self.assertIn(b"/Width 1264", raw)
+            self.assertIn(b"/Height 222", raw)
             self.assertFalse((data / "pdf").exists())
             self.assertFalse((data / "repos_summary.json").exists())
             self.assertEqual(list(Path(tmp).iterdir()), [root])
