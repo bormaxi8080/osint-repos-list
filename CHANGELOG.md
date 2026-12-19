@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.3.0](https://github.com/bormaxi8080/osint-repos-list/tree/v0.3.0) - 2026-12-19
+
+- Style research PDFs with the OSINTech print palette, linked running folios and section bookmarks.
+
 ## [0.2.3](https://github.com/bormaxi8080/osint-repos-list/tree/v0.2.3) - 2026-12-17
 
 - Update project documentation.

@@ -1,0 +1,20 @@
+{
+  "colors": {
+    "graphite": "#101719",
+    "paper": "#F0F5F3",
+    "lime": "#C1F583",
+    "forest": "#236543",
+    "ink": "#142C2A",
+    "surface": "#172124",
+    "caption": "#B6C8C8",
+    "archive": "#82CDFF",
+    "workspace": "#FFBF82"
+  },
+  "print": {
+    "heading": "forest",
+    "body": "ink",
+    "family": "Arial",
+    "bodyPt": 10.5,
+    "headingPt": 13
+  }
+}

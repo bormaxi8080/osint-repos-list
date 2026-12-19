@@ -2,6 +2,7 @@
 
 from urllib.parse import quote
 
+from .pdf_theme import INK, LINK, RULE
 from .pdf_fpdf import XPos, YPos
 from .pdf_fonts import _set_pdf_font
 from .pdf_icons import ICON_SIZE, _pdf_draw_icon
@@ -39,12 +40,12 @@ def _pdf_write_label_with_link(
     label_text = _sanitize_pdf_text(label, pdf)
     link_text_sanitized = _sanitize_pdf_text(link_text, pdf)
 
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
     label_width = pdf.get_string_width(label_text)
     link_width = pdf.get_string_width(link_text_sanitized)
 
     if label_text == "":
-        pdf.set_text_color(0, 0, 255)
+        pdf.set_text_color(*LINK)
         for line in _wrap_pdf_lines(pdf, link_text_sanitized, max_width):
             if line.strip() == "":
                 pdf.ln(line_height)
@@ -57,12 +58,12 @@ def _pdf_write_label_with_link(
                 new_x=XPos.LMARGIN,
                 new_y=YPos.NEXT
             )
-        pdf.set_text_color(0, 0, 0)
+        pdf.set_text_color(*INK)
         return
 
     if label_width + link_width <= max_width:
         pdf.cell(label_width, line_height, text=label_text)
-        pdf.set_text_color(0, 0, 255)
+        pdf.set_text_color(*LINK)
         pdf.cell(
             0,
             line_height,
@@ -71,7 +72,7 @@ def _pdf_write_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-        pdf.set_text_color(0, 0, 0)
+        pdf.set_text_color(*INK)
         return
 
     if label_text != "":
@@ -82,7 +83,7 @@ def _pdf_write_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-    pdf.set_text_color(0, 0, 255)
+    pdf.set_text_color(*LINK)
     for line in _wrap_pdf_lines(pdf, link_text_sanitized, max_width):
         if line.strip() == "":
             pdf.ln(line_height)
@@ -95,7 +96,7 @@ def _pdf_write_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
 
 
 def _pdf_write_bold_label_with_link(
@@ -107,7 +108,7 @@ def _pdf_write_bold_label_with_link(
     line_height=5
 ):
     """Write a bold label and clickable link, wrapping as needed."""
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
     _set_pdf_font(pdf, bold=True, size=11)
     label_text = _sanitize_pdf_text(label, pdf)
     label_width = pdf.get_string_width(label_text)
@@ -117,7 +118,7 @@ def _pdf_write_bold_label_with_link(
     link_width = pdf.get_string_width(link_text_sanitized)
 
     if label_text == "":
-        pdf.set_text_color(0, 0, 255)
+        pdf.set_text_color(*LINK)
         for line in _wrap_pdf_lines(pdf, link_text_sanitized, max_width):
             if line.strip() == "":
                 pdf.ln(line_height)
@@ -130,14 +131,14 @@ def _pdf_write_bold_label_with_link(
                 new_x=XPos.LMARGIN,
                 new_y=YPos.NEXT
             )
-        pdf.set_text_color(0, 0, 0)
+        pdf.set_text_color(*INK)
         return
 
     if label_width + link_width <= max_width:
         _set_pdf_font(pdf, bold=True, size=11)
         pdf.cell(label_width, line_height, text=label_text)
         _set_pdf_font(pdf, bold=False, size=11)
-        pdf.set_text_color(0, 0, 255)
+        pdf.set_text_color(*LINK)
         pdf.cell(
             0,
             line_height,
@@ -146,7 +147,7 @@ def _pdf_write_bold_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-        pdf.set_text_color(0, 0, 0)
+        pdf.set_text_color(*INK)
         return
 
     _set_pdf_font(pdf, bold=True, size=11)
@@ -158,7 +159,7 @@ def _pdf_write_bold_label_with_link(
         new_y=YPos.NEXT
     )
     _set_pdf_font(pdf, bold=False, size=11)
-    pdf.set_text_color(0, 0, 255)
+    pdf.set_text_color(*LINK)
     for line in _wrap_pdf_lines(pdf, link_text_sanitized, max_width):
         if line.strip() == "":
             pdf.ln(line_height)
@@ -171,7 +172,7 @@ def _pdf_write_bold_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
 
 
 def _pdf_write_bold_label_value(
@@ -305,7 +306,7 @@ def _pdf_write_icon_bold_label_with_link(
         _set_pdf_font(pdf, bold=True, size=11)
         pdf.cell(label_width, line_height, text=label_text)
         _set_pdf_font(pdf, bold=False, size=11)
-        pdf.set_text_color(0, 0, 255)
+        pdf.set_text_color(*LINK)
         pdf.cell(
             0,
             line_height,
@@ -314,7 +315,7 @@ def _pdf_write_icon_bold_label_with_link(
             new_x=XPos.LMARGIN,
             new_y=YPos.NEXT
         )
-        pdf.set_text_color(0, 0, 0)
+        pdf.set_text_color(*INK)
         return
 
     _set_pdf_font(pdf, bold=True, size=11)
@@ -326,7 +327,7 @@ def _pdf_write_icon_bold_label_with_link(
         new_y=YPos.NEXT
     )
     _set_pdf_font(pdf, bold=False, size=11)
-    pdf.set_text_color(0, 0, 255)
+    pdf.set_text_color(*LINK)
     first_width = max_width - icon_advance - label_width
     lines = _wrap_pdf_lines_with_first_width(
         pdf,
@@ -354,7 +355,7 @@ def _pdf_write_icon_bold_label_with_link(
             )
     else:
         pdf.ln(line_height)
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
 
 
 def _pdf_write_icon_bold_label_links(
@@ -379,7 +380,7 @@ def _pdf_write_icon_bold_label_links(
 
     pdf.cell(label_width, line_height, text=label_text)
     _set_pdf_font(pdf, bold=False, size=11)
-    pdf.set_text_color(0, 0, 255)
+    pdf.set_text_color(*LINK)
 
     space_width = pdf.get_string_width(" ")
     current_x = pdf.get_x()
@@ -423,7 +424,7 @@ def _pdf_write_icon_bold_label_links(
             pdf.cell(space_width, line_height, text=" ")
             current_x += space_width
 
-    pdf.set_text_color(0, 0, 0)
+    pdf.set_text_color(*INK)
     if current_x != pdf.l_margin:
         pdf.ln(line_height)
     if spacing > 0:
@@ -455,6 +456,6 @@ def _pdf_draw_separator(pdf):
     x_start = pdf.l_margin
     x_end = pdf.w - pdf.r_margin
     y = pdf.get_y()
-    pdf.set_draw_color(170, 170, 170)
+    pdf.set_draw_color(*RULE)
     pdf.line(x_start, y, x_end, y)
     pdf.ln(4)

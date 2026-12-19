@@ -1,6 +1,7 @@
 """Typography shared by PDF layout, measurement and rendering."""
 import re
 
+from .pdf_theme import INK, LINK, RULE
 from .font_assets import ROOT, prepare
 from .pdf_fpdf import FPDF
 
@@ -33,6 +34,8 @@ if FPDF is not None:
 
         def __init__(self, *args, **kwargs):
             super().__init__(*args, **kwargs)
+            self.set_text_color(*INK)
+            self.home_link = self.add_link(page=1)
             self.footer_text = ""
             self.footer_show_page_number = True
 
@@ -57,6 +60,12 @@ if FPDF is not None:
             finally:
                 self.text_shaping = previous
 
+        def header(self):
+            self.set_fill_color(*LINK)
+            self.rect(self.l_margin, 5, 18, 1.3, 'F')
+            self.set_draw_color(*RULE)
+            self.line(self.l_margin+20, 5.65, self.w-self.r_margin, 5.65)
+
         def footer(self):
             footer_text = getattr(self, "footer_text", "")
             show_page_number = getattr(self, "footer_show_page_number", True)
@@ -64,16 +73,18 @@ if FPDF is not None:
                 return
 
             self.set_y(-12)
+            self.set_draw_color(*RULE)
+            self.line(self.l_margin, self.h-13, self.w-self.r_margin, self.h-13)
             if footer_text:
                 _set_pdf_font(self, bold=False, size=9)
-                self.set_text_color(0, 0, 0)
-                self.cell(0, 10, text=footer_text, align="L")
+                self.set_text_color(*INK)
+                self.cell(0, 10, text=footer_text, align="L", link=self.home_link)
 
             if show_page_number:
                 page_no = str(self.page_no())
                 self.set_y(-12)
                 _set_pdf_font(self, bold=True, size=9)
-                self.set_text_color(0, 0, 0)
-                self.cell(0, 10, text=page_no, align="R")
+                self.set_text_color(*INK)
+                self.cell(0, 10, text="OSINTech   /   " + page_no, align="R", link=self.home_link)
 else:
     OSINTPDF = None

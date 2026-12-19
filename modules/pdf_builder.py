@@ -180,6 +180,9 @@ def save_pdf_from_data(
     link_repos = pdf.add_link()
     link_contributors = pdf.add_link()
 
+    pdf.set_title("OSINTech / Research directory")
+    pdf.set_author("OSINTech")
+    pdf.start_section("OSINTech / Contents")
     _write_header_section(
         pdf,
         config["repos_header"],
@@ -211,6 +214,7 @@ def save_pdf_from_data(
 
     if new_repos is not None:
         pdf.add_page()
+        pdf.start_section(config["section_new_repos_title"])
         _write_repositories_section(
             pdf,
             config["section_new_repos_title"],
@@ -220,6 +224,7 @@ def save_pdf_from_data(
         )
 
     pdf.add_page()
+    pdf.start_section(config["section_repos_title"])
     pdf.set_link(link_repos, page=pdf.page_no(), y=pdf.t_margin)
     _write_repositories_section(
         pdf,
@@ -230,6 +235,7 @@ def save_pdf_from_data(
     )
 
     pdf.add_page()
+    pdf.start_section(config["section_contributors_title"])
     pdf.set_link(link_contributors, page=pdf.page_no(), y=pdf.t_margin)
 
     _set_pdf_font(pdf, bold=True, size=16)
